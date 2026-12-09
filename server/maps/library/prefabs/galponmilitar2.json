@@ -1,0 +1,14 @@
+{
+  "name": "GalponMilitar2",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/GalponMilitar2.db",
+  "z_offset": 0.0,
+  "objects_count": 2,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 13190, "pos": [-7.74622, 0.08508, 0.20034], "rot": [3e-05, 1e-05, 89.99988], "materials": [{"slot": 0, "model": 16640, "txd": "a51", "texture": "concretewall22_256", "color": 0}, {"slot": 1, "model": 16093, "txd": "a51_ext", "texture": "corugwall_sandy", "color": 0}, {"slot": 2, "model": 6282, "txd": "beafron2_law2", "texture": "LoadingDoorClean", "color": 0}, {"slot": 3, "model": 7088, "txd": "casinoshops1", "texture": "inwindow1shdw64", "color": 0}, {"slot": 4, "model": 16640, "txd": "a51", "texture": "concretewall22_256", "color": 0}, {"slot": 5, "model": 7247, "txd": "vgncoast", "texture": "mp_bigmetaldoor_256", "color": 0}]},
+    {"model": 1635, "pos": [7.74628, -0.08508, -0.20034], "rot": [1e-05, -2e-05, 179.99982]}
+  ]
+}

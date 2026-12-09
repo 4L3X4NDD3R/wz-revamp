@@ -1,0 +1,28 @@
+{
+  "name": "TorrePrueba",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/TorrePrueba.db",
+  "z_offset": 0.0,
+  "objects_count": 16,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 3279, "pos": [0.00641, -0.00171, -5.05999], "rot": [1e-05, 0.0, 89.99998], "materials": [{"slot": 0, "model": 2669, "txd": "cj_chris", "texture": "cj_metalplate2", "color": 0}, {"slot": 1, "model": 13625, "txd": "crowds", "texture": "ahsjmpostbarx", "color": 0}, {"slot": 2, "model": 19165, "txd": "gtamap", "texture": "metal1-128x128", "color": 0}, {"slot": 4, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 7, "model": 19278, "txd": "skydiveplatforms", "texture": "hazardtile19-2", "color": 0}, {"slot": 8, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}]},
+    {"model": 19791, "pos": [0.00641, -0.00171, -15.05999], "rot": [1e-05, 0.0, 89.99998], "materials": [{"slot": 0, "model": 16640, "txd": "a51", "texture": "concretegroundl1_256", "color": 0}]},
+    {"model": 19790, "pos": [0.00641, -0.00171, -4.68], "rot": [1e-05, 0.0, 89.99998], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}]},
+    {"model": 19790, "pos": [0.00641, -0.00171, 0.30998], "rot": [1e-05, 0.0, 89.99998], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}]},
+    {"model": 19790, "pos": [0.00641, -0.00171, 5.24998], "rot": [1e-05, 0.0, 89.99998], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}]},
+    {"model": 19790, "pos": [0.00741, -0.00073, 6.01999], "rot": [1e-05, 0.0, 89.99998], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}]},
+    {"model": 1499, "pos": [0.10834, 2.42993, 11.00902], "rot": [0.0, 1e-05, 0.0], "materials": [{"slot": 1, "model": 12805, "txd": "ce_loadbay", "texture": "sw_waredoor", "color": 0}]},
+    {"model": 3095, "pos": [0.00741, -0.00073, 15.05999], "rot": [1e-05, 180.0, 89.99998], "materials": [{"slot": 0, "model": 16640, "txd": "a51", "texture": "concretegroundl1_256", "color": 0}, {"slot": 1, "model": 16093, "txd": "a51_ext", "texture": "corugwall_sandy", "color": 0}]},
+    {"model": 19865, "pos": [2.47494, 0.00976, 10.49998], "rot": [0.0, 1e-05, 0.0], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}]},
+    {"model": 19865, "pos": [0.005, -2.48193, 10.49998], "rot": [1e-05, 0.0, 89.99998], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}]},
+    {"model": 19865, "pos": [-2.47494, 0.00976, 10.49998], "rot": [0.0, 1e-05, 0.0], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}]},
+    {"model": 19865, "pos": [2.47494, 0.00976, 12.49999], "rot": [0.0, 2e-05, 0.0], "materials": [{"slot": 0, "model": 3902, "txd": "libertyhi3", "texture": "glass2_64", "color": 0}]},
+    {"model": 19865, "pos": [0.005, -2.48193, 12.49999], "rot": [2e-05, 0.0, 89.99995], "materials": [{"slot": 0, "model": 3902, "txd": "libertyhi3", "texture": "glass2_64", "color": 0}]},
+    {"model": 19865, "pos": [-2.47494, 0.00976, 12.49999], "rot": [0.0, 2e-05, 0.0], "materials": [{"slot": 0, "model": 3902, "txd": "libertyhi3", "texture": "glass2_64", "color": 0}]},
+    {"model": 19865, "pos": [-2.46512, 2.48169, 12.05997], "rot": [89.99999, 179.99998, -90.00001], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}]},
+    {"model": 19383, "pos": [0.88644, 2.40454, 12.75783], "rot": [1e-05, 0.0, 89.99998], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}]}
+  ]
+}

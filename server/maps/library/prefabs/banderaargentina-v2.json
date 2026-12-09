@@ -1,0 +1,15 @@
+{
+  "name": "BanderaArgentina-v2",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/BanderaArgentina-v2.db",
+  "z_offset": 0.0,
+  "objects_count": 3,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 7090, "pos": [0.03003, 0.0, 0.0], "rot": [0.0, 0.0, 0.0], "texts": [{"slot": 2, "text": "ggggggggggggggggggggggggggggggggggggggggggggg", "size": 120, "font": "Webdings", "font_size": 50, "bold": 0, "font_color": 4294967295, "back_color": 4285901531, "align": 1}]},
+    {"model": 7090, "pos": [-0.03003, 0.01001, 0.0], "rot": [0.0, 0.0, 0.0], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 1, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 2, "text": "ð", "size": 130, "font": "Wingdings 2", "font_size": 120, "bold": 0, "font_color": 4294754121, "back_color": 0, "align": 1}]},
+    {"model": 7090, "pos": [-0.03003, -0.01001, 0.0], "rot": [0.0, 0.0, 0.0], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 1, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 2, "text": "ð", "size": 130, "font": "Wingdings 2", "font_size": 120, "bold": 0, "font_color": 4294754121, "back_color": 0, "align": 1}]}
+  ]
+}

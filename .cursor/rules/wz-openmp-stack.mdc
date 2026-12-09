@@ -1,0 +1,22 @@
+---
+description: WZ gamemode Pawn stack conventions when writing or adapting open.mp code
+globs: gamemodes/**/*.pwn
+alwaysApply: false
+---
+
+# WZ open.mp stack
+
+When generating or adapting Pawn from openmp-dataset examples:
+
+- Use `#include <open.mp>`, not `<a_samp>`.
+- Commands: **Pawn.CMD** — `CMD:name(playerid, params[])` with `sscanf2`. Do not use YSI `y_commands` or `ACMD:`.
+- Database: **pp-mysql** (`await mysql_aquery` / `mysql_aquery_s`) on top of the mysql plugin (`a_mysql` is pulled in by `pp-mysql`). Fire-and-forget writes may still use `mysql_tquery`. Do not use `sqlitei` or native `db_*`.
+- Dialogs: **pp-dialogs** (`AwaitDialog` / `ShowPlayerAsyncDialog` + `await_arr`). Do not use easyDialog or `y_dialog`. Yield `1` in any public/CMD that awaits a dialog.
+- Hooks: **pp-hooks** — `#include <pp-hooks>` then `hook OnX(...)`. Unique hook names come from vendored `unique.inc` (not YSI). Do not use YSI `y_hooks`. Define `PP_DEFAULT_PUBLIC_HOOK_METHOD handler_inverted_return` before the first `pp-hooks` include so `return 1` continues the chain like y_hooks (`handler_default` stops later hooks and the original public).
+- Iteration: `foreach` (Open-GTO standalone) for `Player` / plugin iterators (`weapon-config`, ColAndreas). Custom collections use PawnPlus `List` / `Map` + `for_list` / `for_map`. Do not use `YSI_Data/y_iterate`. There is no `pp_iterate` drop-in for connected players.
+- Timers: `SetTimer`/`SetTimerEx`, or `task`/`ptask` from **pp-tasks**. Do not use YSI `y_timers`.
+- Async: `#define PP_SYNTAX_AWAIT`, `PP_SYNTAX_YIELD`, and `PP_MULTILINE_AWAIT` before `#include <PawnPlus>`. Use `yield 1` before `await` inside callbacks/commands. Do not `#define PP_SYNTAX` (full) — `PP_SYNTAX_@@` conflicts with other includes.
+- Admin gate: `if (!IsPlayerAdmin(playerid)) return SendWZMessage(playerid, COLOR_CRIMSON, "...");`
+- Module paths: `gamemodes/modules/...`, not `gamemodes/sss/`.
+
+Dataset for fine-tuning / RAG: `datasets/openmp-dataset/wz-openmp-adapted.jsonl`.

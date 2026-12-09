@@ -1,0 +1,14 @@
+{
+  "server": {
+    "ip": "54.21.18.16",
+    "port": 7777,
+    "name": "WARZONE 2026 | BETA TESTING"
+  },
+  "downloads": {
+    "cef_bundle_url": "https://pub-c6387e693b9441209fa888a5071ae879.r2.dev/launcher/cef/client-files-v1.4.0.zip"
+  },
+  "social": {
+    "discord": "https://discord.gg/wCVXTPS7"
+  },
+  "min_launcher_version": "1.6.3"
+}

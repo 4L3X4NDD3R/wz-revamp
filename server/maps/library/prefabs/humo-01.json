@@ -1,0 +1,13 @@
+{
+  "name": "Humo[01]",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/Humo[01].db",
+  "z_offset": 0.0,
+  "objects_count": 1,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 18726, "pos": [0.0, 0.0, 0.0], "rot": [-1e-05, 9e-05, -100.60011]}
+  ]
+}

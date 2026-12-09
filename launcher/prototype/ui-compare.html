@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launcher: actual vs propuesta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  @font-face { font-family: "Proxima"; src: url("../public/fonts/Proxima Nova Regular.woff2") format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Proxima"; src: url("../public/fonts/Proxima Nova Semibold.woff2") format("woff2"); font-weight: 600; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #1b1d1a; color: #ddd; font-family: "Proxima", system-ui, sans-serif; padding: 24px 16px 60px; }
+  .page { max-width: 1040px; margin: 0 auto; }
+  .page h1 { font: 600 18px "Proxima", sans-serif; color: #eee; margin-bottom: 4px; }
+  .page p.lead { font-size: 13px; color: #9a9a92; margin-bottom: 16px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; align-items: center; }
+  .controls span { font-size: 12px; color: #9a9a92; margin-right: 4px; }
+  .controls button { font: 600 12px "Proxima", sans-serif; padding: 7px 12px; background: #2a2d27; color: #ccc; border: 1px solid #3a3e36; border-radius: 4px; cursor: pointer; }
+  .controls button.on { background: #e6dfc8; color: #151812; border-color: #e6dfc8; }
+  .label { font: 600 12px "Proxima", sans-serif; color: #9a9a92; text-transform: uppercase; letter-spacing: .08em; margin: 18px 0 8px; }
+  .frame-wrap { width: 100%; overflow: hidden; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+  .frame { width: 1000px; height: 700px; transform-origin: 0 0; position: relative; overflow: hidden; }
+  .notes { font-size: 13px; color: #b8b8ae; line-height: 1.55; margin-top: 10px; padding-left: 18px; }
+
+  /* ===================== ACTUAL (replica) ===================== */
+  .old { background: #0a0c0a; display: flex; flex-direction: column; font-family: "Proxima", sans-serif; color: #F5F5DC; }
+  .old .titlebar { height: 32px; display: flex; justify-content: flex-end; align-items: center; gap: 6px; padding: 0 8px; background: #0a0c0a; }
+  .old .titlebar i { width: 30px; height: 22px; display: grid; place-items: center; color: #aaa; font-style: normal; font-size: 13px; }
+  .old .body { flex: 1; display: flex; min-height: 0; }
+  .old .side { width: 280px; display: flex; flex-direction: column; background: rgba(10,14,10,.94); backdrop-filter: blur(14px); border-right: 1px solid rgba(85,107,47,.25); }
+  .old .tabs { display: flex; gap: 6px; padding: 10px 12px 8px; border-bottom: 1px solid rgba(85,107,47,.25); background: rgba(0,0,0,.35); }
+  .old .tab { flex: 1; display: flex; justify-content: center; align-items: center; gap: 6px; padding: 10px 0; border-radius: 8px; font-size: 12px; font-weight: 600; color: #9a9a88; }
+  .old .tab.act { color: #F5F5DC; font-weight: 800; border-bottom: 2px solid #6B8E23; }
+  .old .badge { min-width: 20px; height: 18px; border-radius: 9px; background: #3d4f22; color: #6B8E23; font-size: 10px; font-weight: 800; display: grid; place-items: center; padding: 0 6px; }
+  .old .banner { width: 100%; display: block; }
+  .old .pb { padding: 14px 16px; flex: 1; overflow: hidden; }
+  .old .link { display: flex; align-items: center; gap: 10px; padding: 10px 12px; font-size: 13px; color: #F5F5DC; border-radius: 8px; margin-bottom: 6px; }
+  .old .link svg { width: 16px; height: 16px; fill: #6B8E23; }
+  .old .card { background: rgba(22,28,18,.96); border: 1px solid rgba(85,107,47,.25); border-radius: 10px; padding: 12px; margin-bottom: 12px; }
+  .old .lbl { font-size: 10px; font-weight: 700; color: #6b7358; letter-spacing: 1px; margin-bottom: 6px; }
+  .old .sum { font-size: 13px; font-weight: 600; }
+  .old .hint { font-size: 10px; color: #9a9a88; margin-top: 4px; }
+  .old .crow { margin-top: 10px; display: flex; gap: 8px; align-items: center; font-size: 10px; }
+  .old .crow b { font-weight: 800; letter-spacing: .5px; }
+  .old .crow span { color: #9a9a88; }
+  .old .sect { font-size: 10px; font-weight: 700; color: #6b7358; letter-spacing: 1.2px; margin: 4px 0 10px; }
+  .old .srow { display: flex; align-items: center; gap: 6px; margin-bottom: 10px; font-size: 11px; font-weight: 800; letter-spacing: .4px; }
+  .old .dot { width: 8px; height: 8px; border-radius: 50%; background: #7cb342; animation: pulse 2s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(124,179,66,.45); } 50% { box-shadow: 0 0 0 6px rgba(124,179,66,0); } }
+  .old .prow { display: flex; justify-content: space-between; align-items: flex-end; }
+  .old .pc { font-size: 22px; font-weight: 800; line-height: 24px; }
+  .old .pc small { font-size: 13px; font-weight: 500; color: #9a9a88; }
+  .old .pl { font-size: 10px; font-weight: 700; color: #6B8E23; }
+  .old .profile { background: rgba(85,107,47,.10); border: 1px solid rgba(85,107,47,.3); border-radius: 10px; padding: 12px; }
+  .old .name { display: flex; align-items: center; gap: 8px; background: rgba(0,0,0,.25); border: 1px solid rgba(85,107,47,.25); border-radius: 6px; padding: 8px 10px; font-size: 13px; font-weight: 600; }
+  .old .name svg { width: 14px; height: 14px; }
+  .old .ping { margin-top: 8px; font-size: 10px; font-weight: 700; color: #6b7358; }
+  .old .ping b { color: #FFB74D; }
+  .old .ver { margin-top: 20px; font-size: 9px; color: #6b7358; text-align: center; opacity: .6; }
+  .old .main { flex: 1; position: relative; overflow: hidden; }
+  .old .bg { position: absolute; inset: 0; background: url("../public/warzone-bg-1.jpeg") center/cover; }
+  .old .ov { position: absolute; inset: 0; background: rgba(14,20,8,.72); }
+  .old .vig { position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 20%, rgba(0,0,0,.8) 100%); }
+  .old .center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 32px; }
+  .old .hbadge { font-size: 11px; font-weight: 700; color: rgba(255,255,255,.82); letter-spacing: 2.5px; text-transform: uppercase; margin-bottom: 8px; text-shadow: 0 1px 6px rgba(0,0,0,.9); }
+  .old .htitle { font: 400 56px/58px "Bebas Neue", sans-serif; letter-spacing: 3px; text-shadow: 0 3px 12px rgba(0,0,0,.9); }
+  .old .hsub { font-size: 15px; font-weight: 600; color: #6B8E23; margin-top: 12px; letter-spacing: 1.5px; text-shadow: 0 2px 6px rgba(0,0,0,.8); margin-bottom: 24px; }
+  .old .play { display: flex; align-items: center; justify-content: center; gap: 10px; min-width: 260px; padding: 16px 56px; border-radius: 10px; background: #556B2F; border: 1px solid #6B8E23; box-shadow: 0 6px 12px rgba(0,0,0,.5); color: #fff; font-size: 20px; font-weight: 800; letter-spacing: 2px; transition: .18s; cursor: pointer; }
+  .old .play:hover { transform: translateY(-2px); filter: brightness(1.08); box-shadow: 0 10px 28px rgba(85,107,47,.45); }
+  .old .play.busy { background: rgba(40,48,28,.85); border-color: rgba(107,142,35,.35); opacity: .55; }
+  .old .play svg { width: 18px; height: 18px; fill: #fff; }
+  .old .prog { margin-top: 16px; width: 320px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .old .track { width: 100%; height: 6px; border-radius: 3px; background: #1a1f14; border: 1px solid rgba(107,142,35,.25); overflow: hidden; }
+  .old .fill { height: 100%; background: #6B8E23; }
+  .old .pct { font-size: 11px; font-weight: 700; color: rgba(245,245,220,.7); }
+  .old .pstat { margin-top: 12px; font-size: 12px; font-weight: 600; color: rgba(245,245,220,.75); }
+  .old .dots { position: absolute; bottom: 20px; left: 0; right: 0; display: flex; justify-content: center; gap: 8px; }
+  .old .dots i { width: 6px; height: 6px; border-radius: 3px; background: rgba(255,255,255,.28); }
+  .old .dots i.on { width: 16px; background: rgba(255,255,255,.85); }
+
+  /* ===================== PROPUESTA ===================== */
+  .new {
+    --ink: #0f120d; --ink-2: #161a13; --line: #262c21; --olive: #3b4a2c; --olive-hi: #6f8452;
+    --cream: #e6dfc8; --cream-dim: #a9a593; --muted: #75776a; --amber: #d6a34a; --red: #c0574a; --ok: #8fae5f;
+    background: var(--ink); display: flex; flex-direction: column; font-family: "Proxima", sans-serif; color: var(--cream);
+  }
+  .new .titlebar { height: 32px; display: flex; align-items: center; justify-content: space-between; padding: 0 8px 0 16px; border-bottom: 1px solid var(--line); }
+  .new .titlebar .brand { font: 400 16px "Bebas Neue", sans-serif; letter-spacing: 1.5px; color: var(--cream-dim); }
+  .new .titlebar .wc { display: flex; gap: 2px; }
+  .new .titlebar i { width: 30px; height: 22px; display: grid; place-items: center; color: var(--muted); font-style: normal; font-size: 13px; }
+  .new .body { flex: 1; display: flex; min-height: 0; }
+  .new .side { width: 268px; display: flex; flex-direction: column; background: var(--ink-2); border-right: 1px solid var(--line); }
+  .new .tabs { display: flex; gap: 20px; padding: 0 20px; border-bottom: 1px solid var(--line); }
+  .new .tab { padding: 14px 0 12px; font-size: 13px; font-weight: 600; color: var(--muted); border-bottom: 2px solid transparent; }
+  .new .tab.act { color: var(--cream); border-color: var(--cream); }
+  .new .tab em { font-style: normal; color: var(--muted); font-weight: 400; margin-left: 4px; }
+  .new .sec { padding: 18px 20px; border-bottom: 1px solid var(--line); }
+  .new .k { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+  .new .big { display: flex; align-items: baseline; gap: 8px; }
+  .new .big b { font: 400 40px/1 "Bebas Neue", sans-serif; letter-spacing: 1px; }
+  .new .big span { font-size: 13px; color: var(--cream-dim); }
+  .new .state { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 600; }
+  .new .state::before { content: ""; width: 7px; height: 7px; background: currentColor; }
+  .new .ok { color: var(--ok); } .new .warn { color: var(--amber); } .new .bad { color: var(--red); }
+  .new .meta { margin-top: 10px; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; font-size: 12px; }
+  .new .meta dt { color: var(--muted); } .new .meta dd { color: var(--cream-dim); font-variant-numeric: tabular-nums; }
+  .new .who { display: flex; justify-content: space-between; align-items: center; font-size: 15px; font-weight: 600; }
+  .new .who a { font-size: 12px; font-weight: 400; color: var(--cream-dim); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .new .path { font-size: 12px; color: var(--cream-dim); margin-top: 6px; word-break: break-all; }
+  .new .foot { margin-top: auto; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); border-top: 1px solid var(--line); }
+  .new .foot a { color: var(--cream-dim); text-decoration: none; display: inline-flex; gap: 6px; align-items: center; }
+  .new .foot svg { width: 14px; height: 14px; fill: currentColor; }
+  .new .main { flex: 1; position: relative; overflow: hidden; }
+  .new .bg { position: absolute; inset: 0; background: url("../public/warzone-bg-3.jpg") center/cover; filter: grayscale(.35) contrast(1.05); }
+  .new .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15,18,13,.94) 0%, rgba(15,18,13,.75) 45%, rgba(15,18,13,.25) 100%), linear-gradient(0deg, rgba(15,18,13,.95) 0%, rgba(15,18,13,0) 55%); }
+  .new .content { position: absolute; left: 48px; right: 48px; bottom: 44px; }
+  .new .eyebrow { display: flex; gap: 10px; align-items: center; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--amber); margin-bottom: 10px; }
+  .new .eyebrow span { color: var(--cream-dim); letter-spacing: .04em; text-transform: none; font-weight: 400; }
+  .new h2 { font: 400 104px/.86 "Bebas Neue", sans-serif; letter-spacing: 1px; }
+  .new .mode { font-size: 15px; color: var(--cream-dim); margin: 14px 0 28px; max-width: 460px; line-height: 1.5; }
+  .new .cta-row { display: flex; align-items: center; gap: 22px; }
+  .new .cta { position: relative; width: 300px; height: 64px; background: var(--cream); color: var(--ink); border: 0; cursor: pointer; overflow: hidden; text-align: left; padding: 0 22px; display: flex; flex-direction: column; justify-content: center; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%); transition: background .12s; }
+  .new .cta:hover { background: #f1ebd6; }
+  .new .cta:active { transform: translateY(1px); }
+  .new .cta .t { font: 400 34px/1 "Bebas Neue", sans-serif; letter-spacing: 1.5px; position: relative; }
+  .new .cta .s { font-size: 12px; font-weight: 600; opacity: .7; position: relative; margin-top: 1px; }
+  .new .cta .bar { position: absolute; left: 0; top: 0; bottom: 0; background: #c9c0a3; }
+  .new .cta.busy { cursor: default; background: #8e8a79; }
+  .new .cta.err { background: var(--red); color: #fff; }
+  .new .aside { font-size: 13px; color: var(--cream-dim); line-height: 1.5; }
+  .new .aside b { color: var(--cream); font-weight: 600; }
+  .new .notice { margin-top: 18px; max-width: 520px; font-size: 13px; line-height: 1.5; border-left: 2px solid var(--red); padding: 2px 0 2px 12px; color: var(--cream-dim); }
+  .new .notice b { color: var(--cream); }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Launcher Warzone: actual vs propuesta</h1>
+  <p class="lead">Prototipo estático a 1000×700 (el tamaño de la ventana). Los datos son de ejemplo. Cambiá el estado para ver cómo responde cada versión.</p>
+
+  <div class="controls" id="controls">
+    <span>Estado:</span>
+    <button data-s="ready" class="on">Listo para jugar</button>
+    <button data-s="install">Descargando 42%</button>
+    <button data-s="offline">Servidor caído</button>
+    <button data-s="error">Error de archivos</button>
+  </div>
+
+  <div class="label">Actual</div>
+  <div class="frame-wrap"><div class="frame old" id="old"></div></div>
+
+  <div class="label">Propuesta</div>
+  <div class="frame-wrap"><div class="frame new" id="new"></div></div>
+
+  <ul class="notes">
+    <li>La marca aparece una vez (barra de título); el hero muestra el servidor y el modo, no un eslogan.</li>
+    <li>Contenido abajo a la izquierda con degradado lineal, sin viñeta radial, sombras de texto ni puntos de carrusel.</li>
+    <li>El botón es el estado: JUGAR / progreso dentro del botón / reintentar. El estado no se repite en otro lado.</li>
+    <li>Sidebar plano con líneas divisorias en vez de tarjetas; una sola escala de texto y colores derivados del logo.</li>
+    <li>Fondo: usé otra de las imágenes actuales; idealmente reemplazarlas por capturas propias del servidor.</li>
+  </ul>
+</div>
+
+<script>
+const S = {
+  ready:   { online: true,  players: 18, ping: 42, client: "ready" },
+  install: { online: true,  players: 18, ping: 42, client: "install", pct: 42 },
+  offline: { online: false, players: 0,  ping: null, client: "ready" },
+  error:   { online: true,  players: 18, ping: 42, client: "error" },
+};
+const ico = {
+  play: '<svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>',
+  discord: '<svg viewBox="0 0 24 24"><path d="M19.6 5.3A16 16 0 0015.7 4l-.5 1a15 15 0 00-6.4 0L8.3 4a16 16 0 00-3.9 1.3C1.9 9 1.3 12.6 1.6 16.2a16 16 0 004.8 2.4l1-1.6-1.6-.8.4-.3a11 11 0 009.6 0l.4.3-1.6.8 1 1.6a16 16 0 004.8-2.4c.4-4.2-.6-7.8-2.8-10.9zM8.6 14c-.9 0-1.7-.9-1.7-2s.7-2 1.7-2 1.7.9 1.7 2-.8 2-1.7 2zm6.8 0c-.9 0-1.7-.9-1.7-2s.7-2 1.7-2 1.7.9 1.7 2-.7 2-1.7 2z"/></svg>',
+  user: '<svg viewBox="0 0 24 24" fill="#9a9a88"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6z"/></svg>',
+  pen: '<svg viewBox="0 0 24 24" fill="#556B2F"><path d="M3 17.2V21h3.8L17.8 10l-3.8-3.8zM20.7 7a1 1 0 000-1.4l-2.3-2.3a1 1 0 00-1.4 0l-1.8 1.8 3.8 3.8z"/></svg>',
+};
+
+function oldUI(s) {
+  const busy = s.client === "install";
+  const label = s.client === "error" || busy ? "INSTALAR" : "JUGAR";
+  const srv = s.online ? `<div class="dot"></div><span style="color:#7CB342">EN LINEA · ${s.players}/50</span>` : `<span style="color:#E53935">FUERA DE LINEA</span>`;
+  const cl = { ready: ["LISTO", "#7CB342", "archivos listos"], install: ["INSTALAR", "#E53935", "pulsa instalar para descargar el juego"], error: ["ERROR", "#E53935", "requiere admin"] }[s.client];
+  const status = busy ? "Descargando GTA San Andreas... 1.1 GB / 2.6 GB" : s.client === "error" ? "requiere admin" : "";
+  return `
+  <div class="titlebar"><i>—</i><i>☐</i><i>✕</i></div>
+  <div class="body">
+    <div class="side">
+      <div class="tabs"><div class="tab act">Inicio</div><div class="tab">Jugadores <span class="badge">${s.players}</span></div><div class="tab">Mods</div></div>
+      <img class="banner" src="../public/warzone-banner.png" alt="">
+      <div class="pb">
+        <div class="link">${ico.discord}Servidor de Discord</div>
+        <div class="card" style="margin-top:6px">
+          <div class="lbl">GTA San Andreas</div>
+          <div class="sum">${busy ? "Falta instalar el juego base" : "GTA Warzone listo"}</div>
+          ${busy ? "" : '<div class="hint">C:/Juegos/Warzone GTA</div>'}
+          <div class="crow"><b style="color:${cl[1]}">${cl[0]}</b><span>${cl[2]}</span></div>
+        </div>
+        <div class="sect">ESTADO DEL SERVIDOR</div>
+        <div class="card"><div class="srow">${srv}</div>
+          <div class="prow"><div class="pc">${s.players} <small>/ 50</small></div><div class="pl">Ver lista</div></div></div>
+        <div class="profile"><div class="name">${ico.user}<span style="flex:1">Omar_Villa</span>${ico.pen}</div>
+          ${s.ping != null ? `<div class="ping">PING <b>${s.ping} ms</b></div>` : ""}</div>
+        <div class="ver">launcher v1.6.3</div>
+      </div>
+    </div>
+    <div class="main">
+      <div class="bg"></div><div class="ov"></div><div class="vig"></div>
+      <div class="center">
+        <div class="hbadge">2026 · Beta Testing</div>
+        <div class="htitle">WARZONE</div>
+        <div class="hsub">Despliega en San Andreas</div>
+        <div class="play ${busy ? "busy" : ""}">${ico.play}${label}</div>
+        ${busy ? `<div class="prog"><div class="track"><div class="fill" style="width:${s.pct}%"></div></div><div class="pct">${s.pct}%</div></div>` : ""}
+        ${status ? `<div class="pstat">${status}</div>` : ""}
+      </div>
+      <div class="dots"><i class="on"></i><i></i><i></i></div>
+    </div>
+  </div>`;
+}
+
+function newUI(s) {
+  let cta, aside = "", notice = "";
+  if (s.client === "install") {
+    cta = `<div class="cta busy"><div class="bar" style="width:${s.pct}%"></div><div class="t">Descargando ${s.pct}%</div><div class="s">1,1 de 2,6 GB · 6,2 MB/s</div></div>`;
+    aside = `Podés cerrar el launcher:<br>la descarga sigue donde quedó.`;
+  } else if (s.client === "error") {
+    cta = `<div class="cta err"><div class="t">Reintentar</div><div class="s">Reparar archivos del juego</div></div>`;
+    notice = `<div class="notice"><b>No se pudieron copiar los archivos de SA-MP.</b> La carpeta del juego necesita permisos de administrador. Reintentá y aceptá el aviso de Windows.</div>`;
+  } else if (!s.online) {
+    cta = `<div class="cta busy"><div class="t">Jugar</div><div class="s">Esperando al servidor…</div></div>`;
+    aside = `El servidor no responde.<br>Revisá el <b>Discord</b> por mantenimiento.`;
+  } else {
+    cta = `<div class="cta"><div class="t">Jugar</div><div class="s">Entrar como Omar_Villa</div></div>`;
+    aside = `<b>${s.players} jugando</b> ahora<br>Ping ${s.ping} ms`;
+  }
+  const srvState = s.online ? `<span class="state ok">En línea</span>` : `<span class="state bad">Sin respuesta</span>`;
+  const gameState = { ready: `<span class="state ok">Listo</span>`, install: `<span class="state warn">Descargando</span>`, error: `<span class="state bad">Faltan permisos</span>` }[s.client];
+  return `
+  <div class="titlebar"><div class="brand">OG Warzone</div><div class="wc"><i>—</i><i>☐</i><i>✕</i></div></div>
+  <div class="body">
+    <div class="side">
+      <div class="tabs"><div class="tab act">Inicio</div><div class="tab">Jugadores<em>${s.players}</em></div><div class="tab">Mods</div></div>
+      <div class="sec">
+        <div class="k">Servidor</div>
+        ${srvState}
+        <div class="big" style="margin-top:8px"><b>${s.online ? s.players : "—"}</b><span>/ 50 jugadores</span></div>
+        <dl class="meta">
+          <dt>Ping</dt><dd>${s.ping != null ? s.ping + " ms" : "—"}</dd>
+          <dt>Dirección</dt><dd>54.21.18.16:7777</dd>
+        </dl>
+      </div>
+      <div class="sec">
+        <div class="k">Tu nombre</div>
+        <div class="who">Omar_Villa <a>Cambiar</a></div>
+      </div>
+      <div class="sec">
+        <div class="k">Juego</div>
+        ${gameState}
+        <div class="path">C:\\Juegos\\Warzone GTA</div>
+      </div>
+      <div class="foot"><a>${ico.discord}Discord</a><span>v1.6.3</span></div>
+    </div>
+    <div class="main">
+      <div class="bg"></div><div class="shade"></div>
+      <div class="content">
+        <div class="eyebrow">Beta abierta <span>Temporada 1</span></div>
+        <h2>Warzone 2026</h2>
+        <div class="mode">Team Deathmatch MilSim en San Andreas. (Texto de ejemplo: acá va la descripción real del modo o la novedad de la semana.)</div>
+        <div class="cta-row">${cta}<div class="aside">${aside}</div></div>
+        ${notice}
+      </div>
+    </div>
+  </div>`;
+}
+
+function render(key) {
+  document.getElementById("old").innerHTML = oldUI(S[key]);
+  document.getElementById("new").innerHTML = newUI(S[key]);
+  document.querySelectorAll("#controls button").forEach(b => b.classList.toggle("on", b.dataset.s === key));
+}
+function fit() {
+  document.querySelectorAll(".frame-wrap").forEach(w => {
+    const f = w.firstElementChild, k = Math.min(1, w.clientWidth / 1000);
+    f.style.transform = `scale(${k})`; w.style.height = 700 * k + "px";
+  });
+}
+document.getElementById("controls").addEventListener("click", e => { if (e.target.dataset.s) render(e.target.dataset.s); });
+window.addEventListener("resize", fit);
+render("ready"); fit();
+</script>
+</body>
+</html>

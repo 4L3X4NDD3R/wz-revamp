@@ -1,0 +1,15 @@
+{
+  "name": "CartelSS",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/CartelSS.db",
+  "z_offset": 0.0,
+  "objects_count": 3,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 19325, "pos": [0.0, 0.0, 0.365], "rot": [0.0, 0.0, -135.0], "texts": [{"slot": 0, "text": "Militarstutzpunkt", "size": 140, "font": "Arial", "font_size": 30, "bold": 1, "font_color": 4294967295, "back_color": 0, "align": 1}]},
+    {"model": 19325, "pos": [0.0, 0.0, 0.035], "rot": [0.0, 0.0, -135.0], "texts": [{"slot": 0, "text": "Reichminister Albert Speer", "size": 140, "font": "Arial", "font_size": 20, "bold": 1, "font_color": 4294967295, "back_color": 0, "align": 1}]},
+    {"model": 19325, "pos": [0.0, 0.0, -0.365], "rot": [0.0, 0.0, -135.0], "texts": [{"slot": 0, "text": "NO INGRESAR \\n SIN AUTORIZACIÓN", "size": 140, "font": "Arial", "font_size": 20, "bold": 1, "font_color": 4294967295, "back_color": 0, "align": 1}]}
+  ]
+}

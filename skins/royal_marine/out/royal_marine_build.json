@@ -1,0 +1,57 @@
+{
+  "skin_name": "royal_marine",
+  "body_base": "army",
+  "head_donor": "wmybar",
+  "surgery": {
+    "body_vertices_in": 919,
+    "donor_vertices_in": 1012,
+    "body_vertices_kept": 752,
+    "donor_head_vertices": 261,
+    "body_triangles_kept": 808,
+    "donor_head_triangles": 290,
+    "neck_boundary_triangles_preserved": 22,
+    "head_weights_rewritten": 0,
+    "neck_endpoints_fitted": 14,
+    "degenerate_faces_dropped": 0,
+    "orphan_vertices_dropped": 0,
+    "vertices_out": 1013,
+    "triangles_out": 1098,
+    "head_scale": 1.01355,
+    "crown_target": [
+      0.8649,
+      0.0342,
+      0.0109
+    ]
+  },
+  "beret_faces": 72,
+  "beret_texels": 3617,
+  "skin_tone": {
+    "enabled": true,
+    "reference": "donor head (wmybar)",
+    "head_median_rgb": [
+      143.0,
+      99.0,
+      81.0
+    ],
+    "body_median_rgb_before": [
+      171.0,
+      126.0,
+      101.0
+    ],
+    "gain": [
+      0.836,
+      0.786,
+      0.802
+    ],
+    "texels_changed": 3372
+  },
+  "dff": {
+    "dff_path": "C:\\Users\\omarv\\OneDrive\\Documentos\\SAMP\\Server\\skins\\royal_marine\\out\\royal_marine.dff",
+    "rw_version": "0x1803ffff",
+    "geometry_flags": "0x10036",
+    "vertex_count": 1013,
+    "triangle_count": 1098,
+    "texture_name": "royal_marine"
+  },
+  "atlas_unique_colors": 255
+}

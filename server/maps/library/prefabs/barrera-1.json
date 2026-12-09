@@ -1,0 +1,16 @@
+{
+  "name": "Barrera[1]",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/Barrera[1].db",
+  "z_offset": 0.0,
+  "objects_count": 4,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 3578, "pos": [0.68787, 0.1897, 0.37], "rot": [0.0, 0.0, 90.0], "materials": [{"slot": 0, "model": 18771, "txd": "matstairs", "texture": "hazardwall2", "color": 0}]},
+    {"model": 1237, "pos": [0.65857, 5.85986, -0.37], "rot": [0.0, 1e-05, 0.0]},
+    {"model": 1237, "pos": [0.65857, -5.85986, -0.37], "rot": [0.0, 1e-05, 0.0]},
+    {"model": 1440, "pos": [-0.68774, 3.32275, 0.10999], "rot": [0.0, 0.0, 630.0]}
+  ]
+}

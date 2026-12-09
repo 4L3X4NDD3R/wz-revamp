@@ -1,0 +1,8 @@
+#include "modules/helpers/colors.pwn"
+#include "modules/helpers/class_define.pwn"
+#include "modules/helpers/textdraws/td_kill.pwn"
+#include "modules/helpers/textdraws/td_black_screen.pwn"
+#include "modules/helpers/textdraws/td_peds.pwn"
+#include "modules/helpers/libs.pwn"
+#include "modules/helpers/messaging.pwn"
+#include "modules/helpers/sound.pwn"

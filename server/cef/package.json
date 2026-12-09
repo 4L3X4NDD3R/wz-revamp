@@ -1,0 +1,15 @@
+{
+  "name": "warzone-cef",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run dev --prefix webviews/ui",
+    "dev:auth": "npm run dev --prefix webviews/auth",
+    "dev:backpack": "npm run dev --prefix webviews/backpack",
+    "build": "node scripts/build-all.mjs",
+    "build:ui": "npm run build --prefix webviews/ui",
+    "build:auth": "npm run build --prefix webviews/auth",
+    "build:backpack": "npm run build --prefix webviews/backpack"
+  }
+}

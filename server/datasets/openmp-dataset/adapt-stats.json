@@ -1,0 +1,15 @@
+{
+  "rows_in": 4658,
+  "rows_out": 4658,
+  "by_origin": {
+    "openmp_enriched_dataset.jsonl": 3606,
+    "openmpplus_enriched_dataset.jsonl": 62,
+    "gamemode_enriched_dataset.jsonl": 990
+  },
+  "flags": {
+    "still_has_y_commands": 2,
+    "still_has_sqlitei": 0,
+    "still_has_a_samp": 2,
+    "still_has_acmd": 2
+  }
+}

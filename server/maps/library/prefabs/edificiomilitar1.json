@@ -1,0 +1,13 @@
+{
+  "name": "EdificioMilitar1",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/EdificioMilitar1.db",
+  "z_offset": 0.0,
+  "objects_count": 1,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 12925, "pos": [0.0, 0.0, 0.0], "rot": [0.0, 0.0, 540.0], "materials": [{"slot": 1, "model": 7247, "txd": "vgncoast", "texture": "mp_bigmetaldoor_256", "color": 0}, {"slot": 3, "model": 16093, "txd": "a51_ext", "texture": "corugwall_sandy", "color": 0}, {"slot": 4, "model": 16640, "txd": "a51", "texture": "concretewall22_256", "color": 0}]}
+  ]
+}

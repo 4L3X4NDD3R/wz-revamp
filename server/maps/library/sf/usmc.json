@@ -1,0 +1,21 @@
+{
+  "name": "USMC",
+  "kind": "map",
+  "source": "tstudio/SavedMaps/USMC.db",
+  "edited": "2025-12-23",
+  "author": "Hawk",
+  "county": "SF",
+  "counties": {"SF": 3},
+  "center": [-1285.1, 426.9, 4.9],
+  "bbox": [-1298.7, 426.9, 3.3, -1275.5, 427.0, 6.0],
+  "top_models": [[9958, 1], [10079, 1], [18980, 1]],
+  "objects_count": 3,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 9958, "pos": [-1298.66626, 426.90201, 5.4775], "rot": [1e-05, 0.0, 89.99998], "materials": [{"slot": 0, "model": -1, "txd": "none", "texture": "none", "color": 4282269246}, {"slot": 1, "model": -1, "txd": "none", "texture": "none", "color": 4282269246}, {"slot": 2, "model": -1, "txd": "none", "texture": "none", "color": 4282269246}]},
+    {"model": 10079, "pos": [-1275.47571, 426.90018, 6.02275], "rot": [1e-05, 0.0, 89.99998], "materials": [{"slot": 1, "model": 18773, "txd": "tunnelsections", "texture": "metalflooring44-2", "color": 0}, {"slot": 2, "model": 13625, "txd": "crowds", "texture": "ahsjmpostbarx", "color": 4282269246}, {"slot": 3, "model": -1, "txd": "none", "texture": "none", "color": 4282269246}, {"slot": 4, "model": -1, "txd": "none", "texture": "none", "color": 4282269246}, {"slot": 6, "model": 16640, "txd": "a51", "texture": "scratchedmetal", "color": 4282269246}]},
+    {"model": 18980, "pos": [-1281.23804, 426.98257, 3.34137], "rot": [90.0, 0.0, 90.0]}
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devPath": "http://localhost:8050",
+    "distDir": "../dist",
+    "withGlobalTauri": false
+  },
+  "package": {
+    "productName": "Warzone Launcher",
+    "version": "1.6.7"
+  },
+  "tauri": {
+    "allowlist": {
+      "all": false,
+      "clipboard": {
+        "all": true
+      },
+      "path": {
+        "all": true
+      },
+      "window": {
+        "all": true
+      },
+      "dialog": {
+        "all": true
+      },
+      "os": {
+        "all": true
+      },
+      "fs": {
+        "all": true,
+        "scope": ["**", "**/*", "/**/*", "$HOME/.local/**"],
+        "exists": true
+      },
+      "shell": {
+        "all": false,
+        "open": true
+      },
+      "process": {
+        "all": true
+      }
+    },
+    "bundle": {
+      "active": true,
+      "targets": ["nsis", "updater"],
+      "publisher": "Warzone",
+      "resources": [
+        "warzone-splash.png",
+        "extra/d3dx9_25.dll"
+      ],
+      "identifier": "com.warzone.launcher",
+      "icon": [
+        "icons/32x32.png",
+        "icons/128x128.png",
+        "icons/128x128@2x.png",
+        "icons/icon.icns",
+        "icons/icon.ico"
+      ],
+      "windows": {
+        "allowDowngrades": true,
+        "certificateThumbprint": null,
+        "digestAlgorithm": null,
+        "nsis": {
+          "installMode": "perMachine",
+          "languages": ["Spanish"]
+        },
+        "signCommand": null,
+        "timestampUrl": null,
+        "tsp": false,
+        "webviewFixedRuntimePath": null,
+        "webviewInstallMode": {
+          "silent": false,
+          "type": "embedBootstrapper"
+        },
+        "wix": null
+      }
+    },
+    "security": {
+      "csp": null
+    },
+    "windows": [
+      {
+        "label": "main",
+        "fullscreen": false,
+        "resizable": true,
+        "title": "Warzone Launcher",
+        "width": 1000,
+        "height": 700,
+        "decorations": false,
+        "transparent": true,
+        "userAgent": "warzone-launcher",
+        "center": true
+      }
+    ],
+    "updater": {
+      "active": true,
+      "dialog": false,
+      "endpoints": [
+        "https://pub-c6387e693b9441209fa888a5071ae879.r2.dev/launcher/latest.json"
+      ],
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDM4Q0ZFNDYzRkI2QjNDMzQKUldRMFBHdjdZK1RQT01oYWlHeEIxdHIwYVdrbFU5cklReXQ3bTN6Si9WMVNpNitoS2hUR2cwUWoK",
+      "windows": {
+        "installMode": "passive"
+      }
+    },
+    "macOSPrivateApi": true
+  }
+}

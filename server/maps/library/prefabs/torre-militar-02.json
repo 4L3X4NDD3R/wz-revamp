@@ -1,0 +1,13 @@
+{
+  "name": "Torre[Militar-02]",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/Torre[Militar-02].db",
+  "z_offset": 0.0,
+  "objects_count": 1,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 3279, "pos": [0.0, 0.0, 0.0], "rot": [0.0, -1e-05, 179.99995], "materials": [{"slot": 0, "model": 3629, "txd": "arprtxxref_las", "texture": "ws_corrugateddoor1", "color": 0}, {"slot": 1, "model": 9229, "txd": "hrbr_sfn", "texture": "dt_bridge_rail_texture", "color": 4282137660}, {"slot": 2, "model": 7103, "txd": "vgnplantgen", "texture": "metalwheel5", "color": 4282137660}, {"slot": 3, "model": 18761, "txd": "matracing", "texture": "bridgeframe2", "color": 0}, {"slot": 4, "model": 9229, "txd": "hrbr_sfn", "texture": "dt_bridge_rail_texture", "color": 4282137660}, {"slot": 7, "model": 19278, "txd": "skydiveplatforms", "texture": "hazardtile15-3", "color": 0}, {"slot": 8, "model": 3629, "txd": "arprtxxref_las", "texture": "ws_corrugateddoor1", "color": 0}]}
+  ]
+}

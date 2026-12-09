@@ -1,0 +1,20 @@
+{
+  "name": "EsvasticaGrande",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/EsvasticaGrande.db",
+  "z_offset": 0.0,
+  "objects_count": 8,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 19865, "pos": [-2.23999, 2.24002, -2.46423], "rot": [44.99999, 2e-05, 44.99996], "materials": [{"slot": 0, "model": 19130, "txd": "matarrows", "texture": "red-2-2", "color": 0}]},
+    {"model": 19865, "pos": [-0.75708, 0.74289, -1.05003], "rot": [44.99999, 179.99997, -134.99994], "materials": [{"slot": 0, "model": 19130, "txd": "matarrows", "texture": "red-2-2", "color": 0}]},
+    {"model": 19865, "pos": [-0.78039, 0.70962, -0.34998], "rot": [44.99999, 2e-05, 44.99996], "materials": [{"slot": 0, "model": 19130, "txd": "matarrows", "texture": "red-2-2", "color": 0}]},
+    {"model": 19865, "pos": [0.71667, -0.77331, 1.06419], "rot": [44.99999, 179.99997, -134.99994], "materials": [{"slot": 0, "model": 19130, "txd": "matarrows", "texture": "red-2-2", "color": 0}]},
+    {"model": 19865, "pos": [-0.74292, 0.75705, 3.17846], "rot": [44.99999, 179.99997, -134.99994], "materials": [{"slot": 0, "model": 19130, "txd": "matarrows", "texture": "red-2-2", "color": 0}]},
+    {"model": 19865, "pos": [0.70679, -0.76334, -2.47134], "rot": [44.99999, 2e-05, 44.99996], "materials": [{"slot": 0, "model": 19130, "txd": "matarrows", "texture": "red-2-2", "color": 0}]},
+    {"model": 19865, "pos": [2.23999, -2.24002, -0.35707], "rot": [44.99999, 2e-05, 44.99996], "materials": [{"slot": 0, "model": 19130, "txd": "matarrows", "texture": "red-2-2", "color": 0}]},
+    {"model": 19865, "pos": [0.73498, -0.73501, -3.17846], "rot": [44.99999, 179.99997, -134.99994], "materials": [{"slot": 0, "model": 19130, "txd": "matarrows", "texture": "red-2-2", "color": 0}]}
+  ]
+}

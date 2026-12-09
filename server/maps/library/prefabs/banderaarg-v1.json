@@ -1,0 +1,16 @@
+{
+  "name": "BanderaArg-v1",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/BanderaArg-v1.db",
+  "z_offset": 0.0,
+  "objects_count": 4,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 7090, "pos": [-59.65967, 22.62671, 2.66], "rot": [0.0, 0.0, 0.0], "texts": [{"slot": 2, "text": "ggggggggggggggggggggggggggggggggggggggggggggg", "size": 120, "font": "Webdings", "font_size": 50, "bold": 0, "font_color": 4294967295, "back_color": 4285901531, "align": 1}]},
+    {"model": 19545, "pos": [59.71985, -22.63672, -2.66], "rot": [0.0, 0.0, 90.0], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}]},
+    {"model": 19545, "pos": [59.71985, 14.60242, -2.66], "rot": [0.0, 0.0, 90.0], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}]},
+    {"model": 7090, "pos": [-59.71973, 22.63672, 2.66], "rot": [0.0, 0.0, 0.0], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 1, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 2, "text": "ð", "size": 130, "font": "Wingdings 2", "font_size": 120, "bold": 0, "font_color": 4294754121, "back_color": 0, "align": 1}]}
+  ]
+}

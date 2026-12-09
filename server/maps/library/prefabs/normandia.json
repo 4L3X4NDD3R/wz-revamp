@@ -1,0 +1,17 @@
+{
+  "name": "Normandia",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/Normandia.db",
+  "z_offset": 0.0,
+  "objects_count": 5,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 11694, "pos": [-255.96277, 57.2229, -3.77429], "rot": [0.0, 0.0, 180.0], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "desgreengrass", "color": 0}, {"slot": 2, "model": 12871, "txd": "ce_ground01", "texture": "grassbrn2rockbrnG", "color": 0}, {"slot": 3, "model": 12871, "txd": "ce_ground01", "texture": "rocktbrn128", "color": 0}]},
+    {"model": 11507, "pos": [111.24103, 0.61133, 9.04876], "rot": [0.0, -2e-05, 169.99985], "materials": [{"slot": 0, "model": 12871, "txd": "ce_ground01", "texture": "grassbrn2rockbrnG2", "color": 0}, {"slot": 1, "model": 12871, "txd": "ce_ground01", "texture": "rocktbrn128", "color": 0}, {"slot": 2, "model": 10765, "txd": "airportgnd_sfse", "texture": "desgreengrass", "color": 0}, {"slot": 4, "model": 10765, "txd": "airportgnd_sfse", "texture": "desgreengrass", "color": 0}, {"slot": 5, "model": 12871, "txd": "ce_ground01", "texture": "rocktbrn128", "color": 0}, {"slot": 6, "model": 12871, "txd": "ce_ground01", "texture": "rocktbrn128", "color": 0}]},
+    {"model": 16192, "pos": [290.77417, -77.68555, -9.04876], "rot": [0.0, -1e-05, 179.99995], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "desgreengrass", "color": 0}, {"slot": 1, "model": 12871, "txd": "ce_ground01", "texture": "rocktbrn128", "color": 0}, {"slot": 2, "model": 12871, "txd": "ce_ground01", "texture": "grassbrn2rockbrnG", "color": 0}]},
+    {"model": 16192, "pos": [290.77417, 77.68555, -9.04876], "rot": [0.0, 1e-05, 0.0], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "desgreengrass", "color": 0}, {"slot": 1, "model": 12871, "txd": "ce_ground01", "texture": "rocktbrn128", "color": 0}, {"slot": 2, "model": 12871, "txd": "ce_ground01", "texture": "grassbrn2rockbrnG", "color": 0}]},
+    {"model": 16258, "pos": [-290.77417, 40.22143, 7.93124], "rot": [0.0, 0.0, 46.60001], "materials": [{"slot": 2, "model": 10765, "txd": "airportgnd_sfse", "texture": "desgreengrass", "color": 0}, {"slot": 4, "model": 12871, "txd": "ce_ground01", "texture": "rocktbrn128", "color": 0}, {"slot": 5, "model": 12871, "txd": "ce_ground01", "texture": "grassbrn2rockbrnG", "color": 0}]}
+  ]
+}

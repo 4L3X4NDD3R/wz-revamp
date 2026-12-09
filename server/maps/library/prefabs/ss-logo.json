@@ -1,0 +1,17 @@
+{
+  "name": "SS-LOGO",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/SS-LOGO.db",
+  "z_offset": 0.0,
+  "objects_count": 5,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 18766, "pos": [0.07544, 0.27368, -1.11042], "rot": [-0.00011, 90.00005, 0.00032], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19940, "pos": [-0.65723, -0.27368, -0.19091], "rot": [65.29996, 270.0, -89.99996], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-10-percent", "color": 0}]},
+    {"model": 19940, "pos": [-0.54309, -0.27368, 1.11042], "rot": [65.29996, 270.0, -89.99996], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-10-percent", "color": 0}]},
+    {"model": 19940, "pos": [0.54309, -0.27368, -0.19091], "rot": [65.29996, 270.0, -89.99994], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-10-percent", "color": 0}]},
+    {"model": 19940, "pos": [0.65723, -0.27368, 1.11042], "rot": [65.29996, 270.0, -89.99994], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-10-percent", "color": 0}]}
+  ]
+}

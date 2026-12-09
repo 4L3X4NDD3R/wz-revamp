@@ -1,0 +1,15 @@
+{
+  "name": "AR-Flag",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/AR-Flag.db",
+  "z_offset": 0.0,
+  "objects_count": 3,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 19805, "pos": [0.0, -0.00488, -0.0085], "rot": [0.0, -1e-05, 2e-05], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 1, "text": "R", "size": 130, "font": "Wingdings", "font_size": 100, "bold": 1, "font_color": 4294754121, "back_color": 0, "align": 1}]},
+    {"model": 19805, "pos": [0.0, -0.00488, 0.0085], "rot": [0.0, -1e-05, 2e-05], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 1, "text": "n", "size": 130, "font": "Webdings", "font_size": 40, "bold": 1, "font_color": 4294754121, "back_color": 0, "align": 1}]},
+    {"model": 19805, "pos": [0.0, 0.00513, -0.0085], "rot": [0.0, -1e-05, 2e-05], "materials": [{"slot": 0, "model": 16093, "txd": "a51_ext", "texture": "ws_whitewall2_top", "color": 0}], "texts": [{"slot": 1, "text": "gggggggggggggggggggggggggggg", "size": 130, "font": "Webdings", "font_size": 90, "bold": 1, "font_color": 4294967295, "back_color": 4285901531, "align": 1}]}
+  ]
+}

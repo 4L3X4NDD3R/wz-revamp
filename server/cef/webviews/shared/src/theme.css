@@ -1,0 +1,59 @@
+@font-face {
+  font-family: "Proxima Nova";
+  src: url("./fonts/proxima-nova-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Proxima Nova";
+  src: url("./fonts/proxima-nova-semibold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* Bundled so titles never fall back to a system font inside the game. */
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("./fonts/bebas-neue.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Same palette as the launcher and the website. */
+:root {
+  --wz-ink: #0f120d;
+  --wz-ink-2: #161a13;
+  --wz-line: #262c21;
+  --wz-olive: #3b4a2c;
+  --wz-olive-hi: #6f8452;
+  --wz-cream: #e6dfc8;
+  --wz-cream-dim: #a9a593;
+  --wz-muted: #75776a;
+  --wz-ok: #8fae5f;
+  --wz-amber: #d6a34a;
+  --wz-red: #c0574a;
+
+  /* Legacy names */
+  --wz-bg: var(--wz-ink);
+  --wz-panel: rgba(15, 18, 13, 0.96);
+  --wz-accent: var(--wz-olive);
+  --wz-accent-light: var(--wz-olive-hi);
+  --wz-text: var(--wz-cream);
+  --wz-text-muted: var(--wz-cream-dim);
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: transparent;
+  font-family: "Proxima Nova", system-ui, sans-serif;
+  color: var(--wz-cream);
+}
+
+* {
+  box-sizing: border-box;
+}

@@ -1,0 +1,100 @@
+# --- Local datasets (not uploaded to Hub; large jsonl ignored) ---
+server/datasets/openmp-dataset/raw/
+server/datasets/openmp-dataset/*.jsonl
+
+# --- CEF webviews (inside server) ------------------------
+server/cef/node_modules/
+server/cef/webviews/*/node_modules/
+server/cef/webviews/auth/dist/
+server/cef/webviews/backpack/dist/
+server/cef/webviews/ui/dist/
+server/cef/gm.amx
+tmp-cef-*/
+tmp-cef-*.zip
+
+# --- Server logs / crash dumps ---------------------------
+*.log
+log.txt
+logs/
+server/logs/
+.logs/
+*.dmp
+omp_minidump.dmp
+
+# --- Discord ---------------------------------------------
+discord/.env
+discord/node_modules/
+.discord/.env
+
+# --- Do not keep launcher assets in repo root ------------
+/1.jpeg
+/2.webp
+/3.jpg
+/logo.png
+
+# --- Launcher (Tauri/React/Vite) -------------------------
+launcher/node_modules/
+launcher/dist/
+launcher/dist-ssr/
+launcher/*.local
+launcher/omp-launcher-setup.exe
+launcher/omp-client.dll
+launcher/*.log
+launcher/npm-debug.log*
+launcher/yarn-debug.log*
+launcher/yarn-error.log*
+launcher/pnpm-debug.log*
+launcher/lerna-debug.log*
+launcher/src-tauri/target/
+launcher/warzone-client/target/
+launcher/.vscode/*
+!launcher/.vscode/extensions.json
+launcher/.idea
+launcher/.DS_Store
+launcher/*.suo
+launcher/*.ntvs*
+launcher/*.njsproj
+launcher/*.sln
+launcher/*.sw?
+
+# --- Web app ---------------------------------------------
+web-app/node_modules/
+web-app/.next/
+web-app/out/
+web-app/.env
+web-app/.env.local
+web-app/.env.*.local
+
+# --- Root workspace --------------------------------------
+node_modules/
+
+# Launcher release output (uploaded to R2, not committed)
+launcher/release/
+
+# SSH / signing keys
+*.pem
+*.ppk
+*.key
+
+# Build leftovers
+launcher/.release-staging-*/
+*.tsbuildinfo
+launcher/vite.config.js
+launcher/vite.config.d.ts
+server/scriptfiles/cef/*.pak
+server/scriptfiles/cef/*.pak.manifest
+
+# Python bytecode
+__pycache__/
+
+# Original custom vehicle mods (unwrapped .dff/.txd); the served files are in server/models
+server/vehicles/
+
+# Local secrets (copy the *.example file next to each one)
+server/gamemodes/modules/db_credentials.inc
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example

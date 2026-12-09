@@ -1,0 +1,48 @@
+{
+  "mods": [
+    {
+      "id": "limit",
+      "name": "Limit",
+      "description": "Aumenta la capacidad de renderizar personajes en pantalla",
+      "version": "1",
+      "files": [
+        {
+          "path": "CLEO/limit.cs",
+          "hash": "64abbfda900e98857b6afa6a94d9d2dc"
+        }
+      ]
+    },
+    {
+      "id": "radartec",
+      "name": "Radar cuadrado",
+      "description": "Convierte el radar redondo en cuadrado",
+      "version": "1",
+      "files": [
+        {
+          "path": "radarrect.asi",
+          "hash": "cfa2d51d5c84e3b34959d1c426c182df"
+        },
+        {
+          "path": "modloader/RadarTec/hud.txd",
+          "hash": "d76527b8197ff5a8816539e4286347c0"
+        }
+      ]
+    },
+    {
+      "id": "compass",
+      "name": "Compass táctico",
+      "description": "Brújula táctica estilo PUBG que indica los grados",
+      "version": "1",
+      "files": [
+        {
+          "path": "moonloader/tactical_compass.luac",
+          "hash": "2cb29eff3a0b85b7d1f17a3b81833469"
+        },
+        {
+          "path": "moonloader/wz_compass_gate.lua",
+          "hash": "7cf217b6e8bdff77a4fa3f3d7f9939d8"
+        }
+      ]
+    }
+  ]
+}

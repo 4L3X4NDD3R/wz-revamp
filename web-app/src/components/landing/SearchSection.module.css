@@ -1,0 +1,33 @@
+.section {
+  padding: 2.5rem 0;
+  border-top: 1px solid var(--border-subtle);
+  background: linear-gradient(180deg, #101412 0%, #0b0e0c 100%);
+  scroll-margin-top: var(--header-h);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  text-align: center;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  align-items: center;
+}
+
+.title {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+}
+
+.sub {
+  color: var(--muted);
+  max-width: 42ch;
+}

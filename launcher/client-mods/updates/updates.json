@@ -1,0 +1,209 @@
+{
+  "files": [
+    {
+      "path": "warzone.asi",
+      "hash": "30177f7f2adfb095ac1d76b5b88fb3fe"
+    },
+    {
+      "path": "warzone.asi",
+      "hash": "3ddc68736b10cade66c9ba79f93e329e",
+      "allow_only": true
+    },
+    {
+      "path": "warzone.asi",
+      "hash": "8769c590b6311971b1662f82918ddca6",
+      "allow_only": true
+    },
+    {
+      "path": "warzone.asi",
+      "hash": "2132c3b2e8209fefb3e90cbd73e044f9",
+      "allow_only": true
+    },
+    {
+      "path": "warzone.asi",
+      "hash": "3d8dd85a8fb31a1affa48fd2e9a6ce41",
+      "allow_only": true
+    },
+    {
+      "path": "warzone.asi",
+      "hash": "519463e6cc468d7483a9591b896b6c95",
+      "allow_only": true
+    },
+    {
+      "path": "MoonLoader.asi",
+      "hash": "5ad31bf26f58be9320237805ee47fcaf"
+    },
+    {
+      "path": "lua51.dll",
+      "hash": "4fd367f9d57188fc5e49c75418d42fdf"
+    },
+    {
+      "path": "moonloader/libstd/bitex.lua",
+      "hash": "6d5622d6a3678111894d450c6de00b58"
+    },
+    {
+      "path": "moonloader/libstd/deps.lua",
+      "hash": "7d4d884c91c597fd42592d6de262c1ba"
+    },
+    {
+      "path": "moonloader/libstd/des56.dll",
+      "hash": "0dd0f15fdcdc391be46cd1d450b80048"
+    },
+    {
+      "path": "moonloader/libstd/encoding.lua",
+      "hash": "c1273a2834c598a36d18bea7dda251a2"
+    },
+    {
+      "path": "moonloader/libstd/extensions/bit.lua",
+      "hash": "0c8dd5276e7d17013f7672650cf8aab2"
+    },
+    {
+      "path": "moonloader/libstd/game/globals.lua",
+      "hash": "28d4568328140c7ecae4920214159f35"
+    },
+    {
+      "path": "moonloader/libstd/game/keys.lua",
+      "hash": "ccca8adc1276af2cfcc519edc6a58063"
+    },
+    {
+      "path": "moonloader/libstd/game/models.lua",
+      "hash": "727cacd53565410625f4181c2cfa0763"
+    },
+    {
+      "path": "moonloader/libstd/game/weapons.lua",
+      "hash": "2ea1c8c187ee7de59ef203ce8a09ab78"
+    },
+    {
+      "path": "moonloader/libstd/gzip.lua",
+      "hash": "36c66f3c9d6cc655529773b4af349d6b"
+    },
+    {
+      "path": "moonloader/libstd/iconv.dll",
+      "hash": "74993aad19b374b60b969365f7ef995e"
+    },
+    {
+      "path": "moonloader/libstd/iconv/COPYING-libiconv",
+      "hash": "9f604d8a4f8e74f4f5140845a21b6674"
+    },
+    {
+      "path": "moonloader/libstd/iconv/README-libiconv",
+      "hash": "df3b2056a10f02357a9a66a12cda1021"
+    },
+    {
+      "path": "moonloader/libstd/iconv/README-lua-iconv",
+      "hash": "fe4d6d064c256bd27061250dcb7cf190"
+    },
+    {
+      "path": "moonloader/libstd/inicfg.lua",
+      "hash": "09728410fbcdf9091c87d5fe4e8c85be"
+    },
+    {
+      "path": "moonloader/libstd/lfs.dll",
+      "hash": "f623bd11bec4544bb1086ae6087a76a3"
+    },
+    {
+      "path": "moonloader/libstd/ltn12.lua",
+      "hash": "edef8753511326398c641481d200fc44"
+    },
+    {
+      "path": "moonloader/libstd/matrix3x3.lua",
+      "hash": "31fe3727e41d47ceb37f20a5c0747ad3"
+    },
+    {
+      "path": "moonloader/libstd/md5.lua",
+      "hash": "56cf5537bb8f735198c8636dc6c781ed"
+    },
+    {
+      "path": "moonloader/libstd/md5/core.dll",
+      "hash": "40c6d1833f846b4f5691f4ae4475f2e1"
+    },
+    {
+      "path": "moonloader/libstd/memory.lua",
+      "hash": "0f9ed07c5cc371a33f1a2c21f488e63a"
+    },
+    {
+      "path": "moonloader/libstd/mime.lua",
+      "hash": "2e001d487613c4ae82f79ac23b8c978f"
+    },
+    {
+      "path": "moonloader/libstd/mime/core.dll",
+      "hash": "95d8525de720b36bbdc6baa4ef6e429d"
+    },
+    {
+      "path": "moonloader/libstd/mimetypes.lua",
+      "hash": "8c0ebfb3d2ab4306615750d6df519f65"
+    },
+    {
+      "path": "moonloader/libstd/moonloader.lua",
+      "hash": "b9b9189d2525629624233e5ba84a302b"
+    },
+    {
+      "path": "moonloader/libstd/sampfuncs.lua",
+      "hash": "55a2363d1e22a64b908f940b076d374e"
+    },
+    {
+      "path": "moonloader/libstd/socket.lua",
+      "hash": "818a1f6f53d7a295d78a4c22730cd556"
+    },
+    {
+      "path": "moonloader/libstd/socket/core.dll",
+      "hash": "b42a87378bdcd53981fddf9d6598806f"
+    },
+    {
+      "path": "moonloader/libstd/socket/ftp.lua",
+      "hash": "842cd9e4d470d1cef31b52cffa6dedd0"
+    },
+    {
+      "path": "moonloader/libstd/socket/headers.lua",
+      "hash": "61a437d6aeb2885e15540a01e32f85fe"
+    },
+    {
+      "path": "moonloader/libstd/socket/http.lua",
+      "hash": "eafd39f22b1911a88e18309b1bcbd4ac"
+    },
+    {
+      "path": "moonloader/libstd/socket/smtp.lua",
+      "hash": "163b55d0c7f29f68533758235fdae254"
+    },
+    {
+      "path": "moonloader/libstd/socket/tp.lua",
+      "hash": "8c4adce78db55217f5328c82f23caf21"
+    },
+    {
+      "path": "moonloader/libstd/socket/url.lua",
+      "hash": "626cbfd7a0f77abdf1e46e2052286259"
+    },
+    {
+      "path": "moonloader/libstd/ssl.dll",
+      "hash": "89fd470f887df4035e1a3472ea787f48"
+    },
+    {
+      "path": "moonloader/libstd/ssl.lua",
+      "hash": "335cbc887eb6574f26ccb23ae626b28a"
+    },
+    {
+      "path": "moonloader/libstd/ssl/https.lua",
+      "hash": "e36fe99dac489cf25890ff6674385c59"
+    },
+    {
+      "path": "moonloader/libstd/vector3d.lua",
+      "hash": "a465fda6fe920325f46ef4a3c9055975"
+    },
+    {
+      "path": "moonloader/libstd/vkeys.lua",
+      "hash": "e15282e84ea8be11437f65339ca11374"
+    },
+    {
+      "path": "moonloader/libstd/windows/init.lua",
+      "hash": "c72c192b0f38dd9d5b1513d4867e77ab"
+    },
+    {
+      "path": "moonloader/libstd/windows/message.lua",
+      "hash": "af0c914c261c6c65b638e6e1dd422b9a"
+    },
+    {
+      "path": "moonloader/libstd/zlib.dll",
+      "hash": "7826bcc6906b03eef13d6a94de7b04c9"
+    }
+  ]
+}

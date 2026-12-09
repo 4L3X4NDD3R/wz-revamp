@@ -1,0 +1,14 @@
+{
+  "name": "Puesto[Guardia-01]",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/Puesto[Guardia-01].db",
+  "z_offset": 0.0,
+  "objects_count": 2,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 5837, "pos": [0.89536, -0.69937, 0.71203], "rot": [0.0, 0.0, 0.0], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 1}, {"slot": 1, "model": 9583, "txd": "bigshap_sfw", "texture": "sf_ship_glasst", "color": 0}, {"slot": 3, "model": 3629, "txd": "arprtxxref_las", "texture": "ws_corrugateddoor1", "color": 0}, {"slot": 4, "model": 18773, "txd": "tunnelsections", "texture": "stonewall4", "color": 0}]},
+    {"model": 1499, "pos": [-0.89537, 0.6994, -0.71203], "rot": [0.0, 0.0, 0.0], "materials": [{"slot": 0, "model": 7247, "txd": "vgncoast", "texture": "metalwheel1_128", "color": 0}, {"slot": 1, "model": 3922, "txd": "bistro", "texture": "sw_door11", "color": 0}]}
+  ]
+}

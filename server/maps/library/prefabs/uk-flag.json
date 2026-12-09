@@ -1,0 +1,21 @@
+{
+  "name": "UK-Flag",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/UK-Flag.db",
+  "z_offset": 0.0,
+  "objects_count": 9,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 19805, "pos": [-0.05749, 0.00757, -0.017], "rot": [0.0, 1e-05, 89.99997], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "white", "color": 0}, {"slot": 1, "model": 18901, "txd": "matclothes", "texture": "darkblue", "color": 0}]},
+    {"model": 19805, "pos": [-0.05249, 0.00757, -0.017], "rot": [0.0, 1e-05, 89.99997], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 1, "text": "x", "size": 30, "font": "Webdings", "font_size": 150, "bold": 1, "font_color": 4294967295, "back_color": 0, "align": 1}]},
+    {"model": 19805, "pos": [0.02753, 0.00757, -0.017], "rot": [0.0, 360.0, -89.99998], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 1, "text": "x", "size": 30, "font": "Webdings", "font_size": 150, "bold": 1, "font_color": 4294967295, "back_color": 0, "align": 1}]},
+    {"model": 19805, "pos": [-0.04248, 0.00757, -0.017], "rot": [0.0, 1e-05, 89.99997], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 1, "text": "x", "size": 30, "font": "Webdings", "font_size": 150, "bold": 0, "font_color": 4294901760, "back_color": 0, "align": 1}]},
+    {"model": 19805, "pos": [0.03406, 0.00757, -0.017], "rot": [0.0, -1e-05, -89.99998], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 1, "text": "x", "size": 30, "font": "Webdings", "font_size": 150, "bold": 0, "font_color": 4294901760, "back_color": 0, "align": 1}]},
+    {"model": 19805, "pos": [0.05249, 0.00757, -0.017], "rot": [0.0, -1e-05, -89.99998], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 1, "text": "y", "size": 30, "font": "Webdings", "font_size": 150, "bold": 1, "font_color": 4294967295, "back_color": 0, "align": 1}]},
+    {"model": 19805, "pos": [0.05249, 0.00757, -0.017], "rot": [0.0, -1e-05, -89.99998], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 1, "text": "I", "size": 60, "font": "Arial", "font_size": 199, "bold": 1, "font_color": 4294967295, "back_color": 0, "align": 1}]},
+    {"model": 19805, "pos": [0.05444, 0.00757, 0.017], "rot": [0.0, -1e-05, -89.99998], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 1, "text": "y", "size": 30, "font": "Webdings", "font_size": 140, "bold": 0, "font_color": 4294901760, "back_color": 0, "align": 1}]},
+    {"model": 19805, "pos": [0.05749, -0.00751, -0.017], "rot": [0.0, -1e-05, -89.99998], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 1, "text": "I", "size": 60, "font": "Arial", "font_size": 199, "bold": 0, "font_color": 4294901760, "back_color": 0, "align": 1}]}
+  ]
+}

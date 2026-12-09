@@ -1,0 +1,403 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: transparent;
+  font-family: "Proxima Nova", system-ui, sans-serif;
+  color: #e6dfc8;
+  overflow: hidden;
+}
+
+/* Opaque only for takeover views. Panels (backpack/class/tops) stay transparent. */
+#root[data-view="auth"],
+#root[data-view="blank"] {
+  background: #0f120d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Kept for the ODI cursor only. */
+@keyframes wz-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+
+/* Panels: short fade + lift. No scanlines, flicker or CRT effects (ODI excepted). */
+@keyframes wz-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.wz-in,
+.wz-boot {
+  animation: wz-in 160ms cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+/* Backpack usage banner: slide in from below + countdown bar. */
+@keyframes wz-banner-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.wz-banner-in {
+  animation: wz-banner-in 200ms cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+@keyframes wz-countdown {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
+}
+
+/* Thin scrollbar (CEF / Chromium); vertical only */
+.wz-scroll {
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #3b4a2c transparent;
+}
+
+.wz-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.wz-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.wz-scroll::-webkit-scrollbar-thumb {
+  background: #3b4a2c;
+  border-radius: 0;
+}
+
+.wz-scroll::-webkit-scrollbar-thumb:hover {
+  background: #6f8452;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wz-in,
+  .wz-boot {
+    animation: none;
+  }
+}
+
+/* ODI terminal: high-contrast black and white CRT with a retro phosphor green accent. */
+.odi-root {
+  --odi-fg: #f2f2ee;
+  --odi-dim: rgba(242, 242, 238, 0.5);
+  --odi-faint: rgba(242, 242, 238, 0.1);
+  --odi-accent: #4dff6a;
+  --odi-accent-dim: rgba(77, 255, 106, 0.45);
+  --odi-accent-faint: rgba(77, 255, 106, 0.14);
+  --odi-bg: #030303;
+  font-family: "Lucida Console", Consolas, "Courier New", monospace;
+  color: var(--odi-fg);
+}
+
+.odi-accent {
+  color: var(--odi-accent);
+  text-shadow: 0 0 6px var(--odi-accent-dim);
+}
+
+.odi-bezel {
+  background: linear-gradient(160deg, #2a2b26 0%, #1a1b17 55%, #121310 100%);
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.5);
+}
+
+.odi-screen {
+  background: radial-gradient(ellipse at center, var(--odi-bg) 0%, #000 100%);
+  box-shadow:
+    inset 0 0 90px rgba(0, 0, 0, 0.95),
+    inset 0 0 18px rgba(0, 0, 0, 0.9);
+}
+
+.odi-glow {
+  color: var(--odi-accent);
+  text-shadow: 0 0 8px var(--odi-accent-dim);
+}
+
+.odi-screen::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0px,
+    rgba(0, 0, 0, 0) 2px,
+    rgba(0, 0, 0, 0.28) 3px
+  );
+  z-index: 50;
+}
+
+.odi-vignette {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.55) 100%);
+  z-index: 51;
+}
+
+.odi-line {
+  border-color: var(--odi-dim);
+}
+
+.odi-btn {
+  border: 1px solid var(--odi-dim);
+  color: var(--odi-fg);
+  background: transparent;
+  padding: 1px 8px;
+  line-height: 1.4;
+  transition: background-color 120ms ease-out, color 120ms ease-out;
+}
+
+.odi-btn:hover {
+  border-color: var(--odi-accent);
+  color: var(--odi-accent);
+}
+
+.odi-btn[data-active="true"] {
+  background: var(--odi-fg);
+  border-color: var(--odi-fg);
+  color: #000;
+  text-shadow: none;
+}
+
+.odi-btn:active {
+  transform: translateY(1px);
+}
+
+.odi-row:hover {
+  background: var(--odi-faint);
+}
+
+.odi-row[data-selected="true"] {
+  background: var(--odi-accent-faint);
+  box-shadow: inset 2px 0 0 var(--odi-accent);
+}
+
+.odi-icon:hover svg {
+  color: var(--odi-accent);
+}
+
+.odi-icon[data-selected="true"] .odi-icon-label {
+  background: var(--odi-accent);
+  color: #000;
+  text-shadow: none;
+}
+
+.odi-redact {
+  background: var(--odi-fg);
+  color: transparent;
+  text-shadow: none;
+  user-select: none;
+  padding: 0 1px;
+}
+
+.odi-cursor {
+  display: inline-block;
+  width: 0.6em;
+  height: 1em;
+  vertical-align: text-bottom;
+  background: var(--odi-accent);
+  box-shadow: 0 0 6px var(--odi-accent-dim);
+  animation: wz-blink 1s steps(2, start) infinite;
+}
+
+.odi-scroll {
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--odi-dim) transparent;
+}
+
+.odi-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.odi-scroll::-webkit-scrollbar-thumb {
+  background: var(--odi-dim);
+}
+
+.odi-image {
+  filter: grayscale(1) contrast(1.15) brightness(0.95);
+  mix-blend-mode: screen;
+}
+
+@keyframes odi-power-on {
+  0% {
+    transform: scale(1, 0.004);
+    filter: brightness(4);
+  }
+  45% {
+    transform: scale(1, 0.004);
+    filter: brightness(4);
+  }
+  70% {
+    transform: scale(1, 1.02);
+    filter: brightness(1.6);
+  }
+  100% {
+    transform: scale(1, 1);
+    filter: brightness(1);
+  }
+}
+
+@keyframes odi-power-off {
+  0% {
+    transform: scale(1, 1);
+    filter: brightness(1);
+  }
+  60% {
+    transform: scale(1, 0.004);
+    filter: brightness(3);
+  }
+  100% {
+    transform: scale(0, 0.004);
+    filter: brightness(5);
+  }
+}
+
+@keyframes odi-window-in {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes odi-toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes odi-progress {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+
+.odi-power-on {
+  animation: odi-power-on 520ms cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+.odi-power-off {
+  animation: odi-power-off 260ms cubic-bezier(0.55, 0, 1, 0.45) both;
+}
+
+.odi-window-in {
+  animation: odi-window-in 140ms cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+.odi-toast-in {
+  animation: odi-toast-in 220ms cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+.odi-progress::before {
+  content: "";
+  display: block;
+  width: 40%;
+  height: 100%;
+  background: var(--odi-accent);
+  animation: odi-progress 1.1s linear infinite;
+}
+
+@keyframes odi-event-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes odi-event-live {
+  0%,
+  100% {
+    box-shadow: 0 0 0 var(--odi-accent-faint);
+  }
+  50% {
+    box-shadow: 0 0 10px var(--odi-accent-faint);
+  }
+}
+
+.odi-event-in {
+  animation: odi-event-in 200ms cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+.odi-event-live {
+  animation:
+    odi-event-in 200ms cubic-bezier(0.23, 1, 0.32, 1) both,
+    odi-event-live 2.4s ease-in-out 200ms infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .odi-power-on,
+  .odi-power-off,
+  .odi-window-in,
+  .odi-toast-in,
+  .odi-event-in,
+  .odi-event-live {
+    animation-duration: 1ms;
+  }
+}
+
+/* Season cinematic overlay: letterbox bars and subtitles, never interactive. */
+.cine-bar {
+  background: #000;
+  transition: transform 700ms cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.cine-sub {
+  font-family: "Proxima Nova", system-ui, sans-serif;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+  transition: opacity 260ms ease-out, transform 260ms ease-out;
+}

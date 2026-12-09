@@ -1,0 +1,28 @@
+{
+  "server": {
+    "ip": "54.21.18.16",
+    "port": 7777,
+    "name": "WARZONE 2026 | BETA TESTING"
+  },
+  "downloads": {
+    "gta_rar_url": "https://pub-c6387e693b9441209fa888a5071ae879.r2.dev/gta/GTA.zip",
+    "omp_client_url": "https://assets.open.mp/omp-client-6.dll",
+    "cef_bundle_url": "https://github.com/aurora-mp/omp-cef/releases/latest",
+    "sa_essentials_url": "https://pub-c6387e693b9441209fa888a5071ae879.r2.dev/essentials/ESSENTIALS.zip",
+    "mods_updates_url": "https://pub-c6387e693b9441209fa888a5071ae879.r2.dev/mods"
+  },
+  "social": {
+    "discord": "https://discord.gg/wCVXTPS7",
+    "facebook": ""
+  },
+  "installation": {
+    "gta_path": "",
+    "omp_version": "latest"
+  },
+  "ui": {
+    "loading_image": "warzone-logo.png",
+    "loading_image_path": "",
+    "background_image": "warzone-bg.jpg"
+  }
+}
+

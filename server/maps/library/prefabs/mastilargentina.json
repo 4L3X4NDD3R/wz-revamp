@@ -1,0 +1,21 @@
+{
+  "name": "MastilArgentina",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/MastilArgentina.db",
+  "z_offset": 0.0,
+  "objects_count": 9,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 9583, "pos": [-0.02098, -0.01611, -7.52858], "rot": [0.0, 0.0, 0.0], "materials": [{"slot": 0, "model": 16640, "txd": "a51", "texture": "Metal3_128", "color": 0}]},
+    {"model": 7090, "pos": [0.02097, 0.0, 7.45858], "rot": [0.0, -63.99998, 360.0], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 1, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 2, "model": 17547, "txd": "eastbeach4a_lae2", "texture": "bluestucco1", "color": 0}]},
+    {"model": 7090, "pos": [0.02097, 0.01001, 7.45858], "rot": [0.0, -63.99998, 360.0], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 1, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 2, "text": "g", "size": 10, "font": "Wingdings", "font_size": 160, "bold": 1, "font_color": 4294967295, "back_color": 0, "align": 1}]},
+    {"model": 7090, "pos": [0.02097, -0.02002, 7.45858], "rot": [0.0, -63.99998, 360.0], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 1, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 2, "text": "g", "size": 10, "font": "Wingdings", "font_size": 160, "bold": 1, "font_color": 4294967295, "back_color": 0, "align": 1}]},
+    {"model": 7090, "pos": [0.02097, 0.03003, 7.52858], "rot": [0.0, -63.99997, 0.0], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 1, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 2, "text": "T", "size": 130, "font": "Wingdings", "font_size": 100, "bold": 1, "font_color": 4294754121, "back_color": 0, "align": 1}]},
+    {"model": 7090, "pos": [0.02097, 0.03003, 7.52858], "rot": [0.0, -63.99997, 0.0], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 1, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 2, "text": "]", "size": 130, "font": "Wingdings", "font_size": 100, "bold": 1, "font_color": 4294754121, "back_color": 0, "align": 1}]},
+    {"model": 7090, "pos": [0.02097, -0.04004, 7.52858], "rot": [0.0, -63.99996, 0.0], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 1, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 2, "text": "T", "size": 130, "font": "Wingdings", "font_size": 100, "bold": 1, "font_color": 4294754121, "back_color": 0, "align": 1}]},
+    {"model": 7090, "pos": [0.02097, -0.04004, 7.52858], "rot": [0.0, -63.99996, 0.0], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 1, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 2, "text": "]", "size": 130, "font": "Wingdings", "font_size": 100, "bold": 1, "font_color": 4294754121, "back_color": 0, "align": 1}]},
+    {"model": 7090, "pos": [0.02097, 0.04004, 7.52858], "rot": [0.0, -63.99997, 0.0], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 1, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}], "texts": [{"slot": 2, "text": "K", "size": 130, "font": "Wingdings", "font_size": 70, "bold": 1, "font_color": 4292124733, "back_color": 0, "align": 1}]}
+  ]
+}

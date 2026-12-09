@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: transparent;
+  font-family: "Proxima Nova", system-ui, sans-serif;
+  color: #f5f5dc;
+  overflow: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Corner bracket helper */
+.wz-bracket {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-color: #6b8e23;
+}

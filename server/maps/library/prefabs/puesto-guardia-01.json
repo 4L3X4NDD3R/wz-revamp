@@ -1,0 +1,19 @@
+{
+  "name": "Puesto-Guardia[01]",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/Puesto-Guardia[01].db",
+  "z_offset": 0.0,
+  "objects_count": 7,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 8168, "pos": [-0.08105, 0.00073, 3.34178], "rot": [0.0001, 0.00033, 16.68679], "materials": [{"slot": 6, "model": 19325, "txd": "lsmall_shops", "texture": "lsmall_window01", "color": 4282269246}, {"slot": 7, "model": 12805, "txd": "ce_loadbay", "texture": "sw_waredoor", "color": 0}, {"slot": 8, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}, {"slot": 10, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}]},
+    {"model": 19790, "pos": [-1.22131, 0.00354, -3.42], "rot": [0.0, 0.0001, 0.0], "materials": [{"slot": 0, "model": 16640, "txd": "a51", "texture": "ws_stationfloor", "color": 0}]},
+    {"model": 19790, "pos": [1.04797, 0.00354, -3.418], "rot": [0.0, 0.0001, 0.0], "materials": [{"slot": 0, "model": 16640, "txd": "a51", "texture": "ws_stationfloor", "color": 0}]},
+    {"model": 2949, "pos": [-0.81348, -2.4082, 1.439], "rot": [0.00013, -0.0, 89.99947]},
+    {"model": 19940, "pos": [-3.40649, 2.40991, 3.42], "rot": [89.99999, 90.00012, -89.99996], "materials": [{"slot": 0, "model": 4835, "txd": "airoads_las", "texture": "concretenewb256", "color": 0}]},
+    {"model": 19940, "pos": [-3.40649, -2.40991, 3.42], "rot": [89.99999, 90.00012, -89.99996], "materials": [{"slot": 0, "model": 4835, "txd": "airoads_las", "texture": "concretenewb256", "color": 0}]},
+    {"model": 1567, "pos": [3.40662, 1.75195, 1.439], "rot": [-2e-05, -1e-05, -90.00008], "materials": [{"slot": 1, "model": 16640, "txd": "a51", "texture": "Metal3_128", "color": 0}]}
+  ]
+}

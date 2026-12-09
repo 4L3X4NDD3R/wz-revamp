@@ -1,0 +1,21 @@
+{
+  "name": "BannerEsvastica",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/BannerEsvastica.db",
+  "z_offset": 0.0,
+  "objects_count": 9,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 1827, "pos": [0.49109, 0.01422, 2.28198], "rot": [89.99999, 402.75171, -87.75174], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 1, "model": 10765, "txd": "airportgnd_sfse", "texture": "white", "color": 0}]},
+    {"model": 19865, "pos": [-0.49109, 0.42645, 2.35679], "rot": [89.99999, 492.75171, -87.75174], "materials": [{"slot": 0, "model": 19130, "txd": "matarrows", "texture": "red-2-2", "color": 0}]},
+    {"model": 2655, "pos": [0.09363, -0.23663, 2.13803], "rot": [-2e-05, 45.00002, -45.00008], "texts": [{"slot": 0, "text": "l", "size": 100, "font": "Arial", "font_size": 199, "bold": 1, "font_color": 4278190080, "back_color": 0, "align": 0}]},
+    {"model": 2655, "pos": [0.06848, -0.21149, 2.41396], "rot": [-2e-05, 135.0, -45.00008], "texts": [{"slot": 0, "text": "l", "size": 100, "font": "Arial", "font_size": 199, "bold": 1, "font_color": 4278190080, "back_color": 0, "align": 0}]},
+    {"model": 2655, "pos": [0.28345, -0.42645, 2.63321], "rot": [-2e-05, 135.0, -45.00008], "texts": [{"slot": 0, "text": "l", "size": 100, "font": "Arial", "font_size": 150, "bold": 1, "font_color": 4278190080, "back_color": 0, "align": 0}]},
+    {"model": 2655, "pos": [-0.31665, 0.17364, 2.322], "rot": [-2e-05, 135.0, -45.00008], "texts": [{"slot": 0, "text": "l", "size": 100, "font": "Arial", "font_size": 150, "bold": 1, "font_color": 4278190080, "back_color": 0, "align": 0}]},
+    {"model": 2655, "pos": [-0.07654, -0.06647, 2.43519], "rot": [-2e-05, 45.00002, -45.00008], "texts": [{"slot": 0, "text": "l", "size": 100, "font": "Arial", "font_size": 150, "bold": 1, "font_color": 4278190080, "back_color": 0, "align": 0}]},
+    {"model": 2655, "pos": [0.14832, -0.29156, 1.59369], "rot": [-2e-05, 45.00002, -45.00008], "texts": [{"slot": 0, "text": "l", "size": 100, "font": "Arial", "font_size": 150, "bold": 1, "font_color": 4278190080, "back_color": 0, "align": 0}]},
+    {"model": 19865, "pos": [-0.49109, 0.42645, -2.63321], "rot": [89.99999, 492.75171, -87.75174], "materials": [{"slot": 0, "model": 19130, "txd": "matarrows", "texture": "red-2-2", "color": 0}]}
+  ]
+}

@@ -1,0 +1,6 @@
+#include "modules/systems/social/company.pwn"
+#include "modules/systems/social/support.pwn"
+#include "modules/systems/social/tops.pwn"
+#include "modules/systems/social/player_stats.pwn"
+#include "modules/systems/social/playtime.pwn"
+#include "modules/systems/social/calling_cards.pwn"

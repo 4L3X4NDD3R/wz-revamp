@@ -1,0 +1,22 @@
+{
+  "name": "warzone-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "launcher",
+    "web-app",
+    "server/cef",
+    "server/cef/webviews/ui",
+    "server/cef/webviews/auth",
+    "server/cef/webviews/backpack"
+  ],
+  "scripts": {
+    "dev:launcher": "npm run start --workspace launcher",
+    "dev:web": "npm run dev --workspace web-app",
+    "build:cef": "npm run build --workspace server/cef",
+    "build:launcher": "npm run release --workspace launcher",
+    "build:web": "npm run build --workspace web-app",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down"
+  }
+}

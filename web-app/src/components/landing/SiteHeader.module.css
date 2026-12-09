@@ -1,0 +1,77 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  height: var(--header-h);
+  border-bottom: 1px solid var(--border-subtle);
+  background: rgba(11, 14, 12, 0.86);
+  backdrop-filter: blur(10px);
+}
+
+.inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 1.45rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #e8d9a8;
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.86rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.nav a:hover {
+  color: var(--accent);
+}
+
+.download {
+  color: #14110a !important;
+  border: 1px solid var(--accent);
+  padding: 0.4rem 0.75rem;
+  background: var(--accent);
+  font-weight: 700;
+}
+
+.download:hover {
+  filter: brightness(1.05);
+}
+
+.discord {
+  color: var(--foreground) !important;
+  border: 1px solid var(--border);
+  padding: 0.4rem 0.75rem;
+  background: var(--accent-soft);
+}
+
+.discord:hover {
+  color: #e8d9a8 !important;
+}
+
+@media (max-width: 640px) {
+  .nav a:not(.discord):not(.download) {
+    display: none;
+  }
+}

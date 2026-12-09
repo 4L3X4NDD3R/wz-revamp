@@ -1,0 +1,4 @@
+{
+  "_comment": "Copy mods_updates_url into %LOCALAPPDATA%\\omp-launcher\\launcher-config.json for local testing. Serves updates.json and suggested.json.",
+  "mods_updates_url": "http://127.0.0.1:8765"
+}

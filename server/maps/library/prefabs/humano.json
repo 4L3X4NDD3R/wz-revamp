@@ -1,0 +1,20 @@
+{
+  "name": "Humano",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/Humano.db",
+  "z_offset": 0.0,
+  "objects_count": 8,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 2745, "pos": [-0.85767, -8.75281, -0.17236], "rot": [1e-05, -0.0, 134.99998], "materials": [{"slot": 3, "model": 19424, "txd": "headphones", "texture": "headphones01", "color": 0}, {"slot": 5, "model": 3092, "txd": "deadcopx", "texture": "tied_cop", "color": 0}]},
+    {"model": 19515, "pos": [-0.91846, -8.79968, 0.61592], "rot": [-30.1, 270.0, -44.99997], "materials": [{"slot": 0, "model": -1, "txd": "none", "texture": "none", "color": 4282137660}]},
+    {"model": 19515, "pos": [-0.87573, -8.75696, 0.58082], "rot": [-30.1, 270.0, -44.99997], "materials": [{"slot": 0, "model": -1, "txd": "none", "texture": "none", "color": 4282137660}]},
+    {"model": 2035, "pos": [-1.00171, -8.90552, 0.7213], "rot": [25.3, -65.00002, 39.20001], "materials": [{"slot": 0, "model": 3629, "txd": "arprtxxref_las", "texture": "ws_corrugateddoor1", "color": 4291019715}]},
+    {"model": 368, "pos": [-0.66431, -8.5849, 0.94179], "rot": [0.0, 90.0, 315.0]},
+    {"model": 363, "pos": [-1.1228, -9.08301, 0.4818], "rot": [0.0, 0.0, 0.0], "materials": [{"slot": 0, "model": -1, "txd": "none", "texture": "none", "color": 4291019715}]},
+    {"model": 19773, "pos": [-1.14014, -8.72766, 0.23275], "rot": [0.0, -10.89999, 135.0]},
+    {"model": 2745, "pos": [1.14014, 9.08301, -0.94179], "rot": [25.30002, -1e-05, 168.49992], "materials": [{"slot": 3, "model": 19424, "txd": "headphones", "texture": "headphones01", "color": 0}, {"slot": 5, "model": 14612, "txd": "ab_abattoir_box", "texture": "ab_bloodfloor", "color": 0}]}
+  ]
+}

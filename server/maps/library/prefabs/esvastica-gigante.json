@@ -1,0 +1,25 @@
+{
+  "name": "Esvastica_Gigante",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/Esvastica_Gigante.db",
+  "z_offset": 0.0,
+  "objects_count": 13,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 18766, "pos": [-1.0415, 0.42446, 1.28595], "rot": [-8e-05, 90.0, 135.00021], "materials": [{"slot": 0, "model": 3979, "txd": "civic01_lan", "texture": "sl_concretewall1", "color": 0}]},
+    {"model": 18766, "pos": [0.38672, -1.00382, 1.28595], "rot": [-8e-05, 90.0, 135.00021], "materials": [{"slot": 0, "model": 3979, "txd": "civic01_lan", "texture": "sl_concretewall1", "color": 0}]},
+    {"model": 18766, "pos": [-0.01611, 0.00747, 1.79595], "rot": [-7e-05, 90.0, 135.00017], "materials": [{"slot": 0, "model": 19130, "txd": "matarrows", "texture": "red-2-2", "color": 0}]},
+    {"model": 18766, "pos": [-0.61011, -0.58657, 1.79595], "rot": [-7e-05, 90.0, 135.00017], "materials": [{"slot": 0, "model": 19130, "txd": "matarrows", "texture": "red-2-2", "color": 0}]},
+    {"model": 18766, "pos": [-1.0415, 0.42446, 1.28595], "rot": [-8e-05, 90.0, 135.00021], "materials": [{"slot": 0, "model": 3979, "txd": "civic01_lan", "texture": "sl_concretewall1", "color": 0}]},
+    {"model": 19940, "pos": [0.39648, 0.36888, 3.30579], "rot": [44.99999, 269.99997, -135.00001], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19940, "pos": [0.39648, 0.36888, 3.30579], "rot": [44.99997, 89.99992, 44.99958], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19939, "pos": [-0.23852, 1.00382, 3.51094], "rot": [44.99999, 269.99997, -135.00001], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19939, "pos": [0.25647, 0.50888, 2.40084], "rot": [-44.99999, 269.99997, -134.99994], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19939, "pos": [0.5365, 0.22887, 4.211], "rot": [-44.99999, 269.99997, -134.99994], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19939, "pos": [1.04138, -0.27608, 3.11505], "rot": [44.99999, 269.99997, -135.00001], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 18886, "pos": [-0.36059, -0.38657, 3.31596], "rot": [90.0, 45.0002, -89.99999], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "white", "color": 0}, {"slot": 1, "model": 10765, "txd": "airportgnd_sfse", "texture": "white", "color": 0}, {"slot": 2, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 7313, "pos": [0.18799, 0.20052, -4.211], "rot": [0.0, 0.0, 135.0], "texts": [{"slot": 0, "text": "SchutzStaffel", "size": 70, "font": "Georgia", "font_size": 25, "bold": 0, "font_color": 4294967295, "back_color": 4278190080, "align": 1}]}
+  ]
+}

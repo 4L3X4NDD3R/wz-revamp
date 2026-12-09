@@ -1,0 +1,13 @@
+{
+  "name": "Mancha[Sangre-01]",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/Mancha[Sangre-01].db",
+  "z_offset": 0.0,
+  "objects_count": 1,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 19364, "pos": [0.0, 0.0, 0.0], "rot": [0.0, 90.0, 0.0], "materials": [{"slot": 0, "model": 14612, "txd": "ab_abattoir_box", "texture": "ab_bloodfloor", "color": 0}]}
+  ]
+}

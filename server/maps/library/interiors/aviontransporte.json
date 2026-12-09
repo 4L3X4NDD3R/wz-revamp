@@ -1,0 +1,22 @@
+{
+  "name": "AvionTransporte",
+  "kind": "map",
+  "source": "tstudio/SavedMaps/AvionTransporte.db",
+  "edited": "2025-04-03",
+  "author": "Hawk",
+  "county": "INT",
+  "counties": {"INT": 4},
+  "center": [315.8, 1004.3, 1954.8],
+  "bbox": [315.8, 1001.0, 1954.6, 315.8, 1005.9, 1955.2],
+  "top_models": [[14553, 1], [14548, 1], [14550, 1], [14551, 1]],
+  "objects_count": 4,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 14553, "pos": [315.82812, 1000.95874, 1954.58252], "rot": [12.99939, 0.0, 0.0]},
+    {"model": 14548, "pos": [315.8125, 1004.59491, 1955.15735], "rot": [12.99939, 0.0, 0.0]},
+    {"model": 14550, "pos": [315.83594, 1005.86206, 1954.80871], "rot": [12.99939, 0.0, 0.0]},
+    {"model": 14551, "pos": [315.83594, 1005.86206, 1954.80871], "rot": [12.99939, 0.0, 0.0]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Esvastica-Mediana",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/Esvastica-Mediana.db",
+  "z_offset": 0.0,
+  "objects_count": 6,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 19940, "pos": [0.0072, 0.0, -0.00014], "rot": [45.0, 269.99997, 90.00002], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19940, "pos": [0.0072, 0.0, -0.00014], "rot": [44.99999, 90.0, -89.99998], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19939, "pos": [0.90515, 0.0, 0.20502], "rot": [45.0, 269.99997, 90.00002], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19939, "pos": [0.20508, 0.0, -0.90508], "rot": [-45.0, 269.99997, 90.00001], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19939, "pos": [-0.19092, 0.0, 0.90507], "rot": [-45.0, 269.99997, 90.00001], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19939, "pos": [-0.90503, 0.0, -0.19087], "rot": [45.0, 269.99997, 90.00002], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]}
+  ]
+}

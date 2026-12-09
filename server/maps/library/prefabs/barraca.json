@@ -1,0 +1,17 @@
+{
+  "name": "Barraca",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/Barraca.db",
+  "z_offset": 0.0,
+  "objects_count": 5,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 3932, "pos": [-2.6051, -0.6438, 0.8384], "rot": [-1e-05, 1e-05, -1e-05], "materials": [{"slot": 0, "model": 16093, "txd": "a51_ext", "texture": "corugwall_sandy", "color": 0}, {"slot": 1, "model": 16093, "txd": "a51_ext", "texture": "corugwall_sandy", "color": 0}]},
+    {"model": 3932, "pos": [2.99451, -0.63379, 0.8384], "rot": [1e-05, -1e-05, 179.99986], "materials": [{"slot": 0, "model": 16093, "txd": "a51_ext", "texture": "corugwall_sandy", "color": 0}, {"slot": 1, "model": 16093, "txd": "a51_ext", "texture": "corugwall_sandy", "color": 0}]},
+    {"model": 919, "pos": [-5.77271, 1.151, -0.37279], "rot": [1e-05, 1e-05, 89.99992]},
+    {"model": 2911, "pos": [-5.36658, -1.151, -0.8384], "rot": [1e-05, 1e-05, 89.99992]},
+    {"model": 2911, "pos": [5.77271, -1.151, -0.8384], "rot": [1e-05, 1e-05, 89.99992]}
+  ]
+}

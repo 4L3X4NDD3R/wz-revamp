@@ -1,0 +1,117 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+}
+
+.eyebrow {
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #b8a46a;
+}
+
+.title {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  line-height: 1;
+}
+
+.clan {
+  color: #b7b1a3;
+  margin-top: -0.4rem;
+}
+
+.previewLabel {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+.preview {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  background: #050705;
+  max-width: 700px;
+  padding: 0.75rem;
+}
+
+.preview img {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 0.75rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.75rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.stat span {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #b8a46a;
+}
+
+.stat strong {
+  font-size: 1.25rem;
+}
+
+.weapons h2 {
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #b8a46a;
+  margin-bottom: 0.75rem;
+}
+
+.weapons ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.weapons li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem 0.75rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.weapons strong {
+  color: #b8a46a;
+}
+
+.empty,
+.error {
+  color: #9d978a;
+}
+
+.share {
+  font-size: 0.9rem;
+  color: #b7b1a3;
+  word-break: break-all;
+}
+
+.share code {
+  color: #e8d9a8;
+}

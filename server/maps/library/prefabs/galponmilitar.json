@@ -1,0 +1,21 @@
+{
+  "name": "GalponMilitar",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/GalponMilitar.db",
+  "z_offset": 0.0,
+  "objects_count": 9,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 8251, "pos": [-3.67883, 0.01593, 1.34003], "rot": [0.0, 0.0, 360.0], "materials": [{"slot": 2, "model": 16093, "txd": "a51_ext", "texture": "corugwall_sandy", "color": 0}, {"slot": 3, "model": 16093, "txd": "a51_ext", "texture": "corugwall_sandy", "color": 0}, {"slot": 4, "model": 18065, "txd": "ab_sfammumain", "texture": "gun_door1", "color": 0}, {"slot": 6, "model": 2772, "txd": "airp_prop", "texture": "CJ_BANDEDMETAL", "color": 0}, {"slot": 7, "model": 16093, "txd": "a51_ext", "texture": "corugwall_sandy", "color": 0}, {"slot": 8, "model": 16640, "txd": "a51", "texture": "concretemanky", "color": 0}]},
+    {"model": 18981, "pos": [-3.64563, 0.0199, -2.79], "rot": [0.0, 90.00004, 0.0], "materials": [{"slot": 0, "model": 18065, "txd": "ab_sfammumain", "texture": "gun_floor1", "color": 0}]},
+    {"model": 19295, "pos": [10.29578, -0.06549, 2.79], "rot": [0.0, 0.0, 0.0]},
+    {"model": 19295, "pos": [2.16577, 0.09466, 2.20001], "rot": [0.0, 0.0, 0.0]},
+    {"model": 19295, "pos": [-10.2959, 0.09466, 2.20001], "rot": [0.0, 0.0, 0.0]},
+    {"model": 19295, "pos": [2.16577, -6.3056, 2.20001], "rot": [0.0, 1e-05, 0.0]},
+    {"model": 19295, "pos": [-10.2959, -6.3056, 2.20001], "rot": [0.0, 1e-05, 0.0]},
+    {"model": 19295, "pos": [2.16577, 6.3056, 2.20001], "rot": [0.0, 1e-05, 0.0]},
+    {"model": 19295, "pos": [-10.2959, 6.3056, 2.20001], "rot": [0.0, 1e-05, 0.0]}
+  ]
+}

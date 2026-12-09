@@ -1,0 +1,17 @@
+{
+  "name": "PuestoA51",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/PuestoA51.db",
+  "z_offset": 0.0,
+  "objects_count": 5,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 16638, "pos": [1.65039, 0.15124, -0.94141], "rot": [-1e-05, 1e-05, 89.99995], "materials": [{"slot": 0, "model": 13625, "txd": "crowds", "texture": "ahsjmpostbarx", "color": 0}, {"slot": 1, "model": 17588, "txd": "lae2coast_alpha", "texture": "plainglass", "color": 0}, {"slot": 2, "model": 16640, "txd": "a51", "texture": "scratchedmetal", "color": 0}, {"slot": 3, "model": 13625, "txd": "crowds", "texture": "ahsjmpostbarx", "color": 0}]},
+    {"model": 16093, "pos": [0.68164, 0.07312, 0.80859], "rot": [-1e-05, 1e-05, 89.99995], "materials": [{"slot": 0, "model": 10765, "txd": "airportgnd_sfse", "texture": "ws_airpt_concrete", "color": 0}, {"slot": 1, "model": 16640, "txd": "a51", "texture": "concretegroundl1_256", "color": 0}, {"slot": 2, "model": 19787, "txd": "samplcdtvs1", "texture": "samplcdtv1", "color": 0}, {"slot": 3, "model": 19787, "txd": "samplcdtvs1", "texture": "samplcdtv1", "color": 0}, {"slot": 5, "model": 9818, "txd": "ship_brijsfw", "texture": "ship_greenscreen1", "color": 0}, {"slot": 6, "model": 16640, "txd": "a51", "texture": "scratchedmetal", "color": 0}, {"slot": 7, "model": 16640, "txd": "a51", "texture": "concretegroundl1_256", "color": 0}]},
+    {"model": 1499, "pos": [-0.9176, -3.26392, 0.52763], "rot": [-3e-05, -3e-05, 0.00035], "materials": [{"slot": 1, "model": 2949, "txd": "kmb_lockdoortxd", "texture": "locked_door", "color": 0}]},
+    {"model": 19866, "pos": [-1.65039, -3.18445, 0.94141], "rot": [89.99999, 263.22592, -173.22603], "materials": [{"slot": 0, "model": 16640, "txd": "a51", "texture": "concretegroundl1_256", "color": 0}]},
+    {"model": 19865, "pos": [-1.34656, 3.26392, 0.94141], "rot": [89.99999, 263.22592, -173.22603], "materials": [{"slot": 0, "model": 16640, "txd": "a51", "texture": "concretegroundl1_256", "color": 0}]}
+  ]
+}

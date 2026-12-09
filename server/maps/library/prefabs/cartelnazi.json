@@ -1,0 +1,22 @@
+{
+  "name": "CartelNazi",
+  "kind": "prefab",
+  "source": "tstudio/PreFabs/CartelNazi.db",
+  "z_offset": 0.0,
+  "objects_count": 10,
+  "removed_count": 0,
+  "unresolved_materials": 0,
+  "removed_buildings": [],
+  "objects": [
+    {"model": 10838, "pos": [0.01855, -0.22778, 0.26831], "rot": [1e-05, 1e-05, 89.99995], "materials": [{"slot": 0, "model": 2823, "txd": "gb_kitchtake", "texture": "deep_red64", "color": 0}, {"slot": 4, "model": 16640, "txd": "a51", "texture": "concretegroundl1_256", "color": 0}]},
+    {"model": 19940, "pos": [0.55151, -0.25244, 0.5692], "rot": [44.99998, 269.99994, -89.99969], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19940, "pos": [1.66162, -0.25244, 0.56223], "rot": [45.0, -89.9999, 89.99985], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19940, "pos": [0.55859, -0.25244, -0.54086], "rot": [45.0, -89.9999, 89.99985], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19940, "pos": [0.55884, -0.25244, -1.64418], "rot": [44.99998, 269.99994, -89.99969], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19940, "pos": [-1.66162, -0.25244, -0.54803], "rot": [-45.00003, 89.99975, -90.00047], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19940, "pos": [-0.55151, -0.25244, -0.54108], "rot": [-44.99998, 449.99997, 90.0], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19940, "pos": [-0.53735, -0.25244, 0.54088], "rot": [-44.99998, 90.00011, -89.99956], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 19940, "pos": [-0.5376, -0.25244, 1.64418], "rot": [-44.99998, 90.00001, 90.0], "materials": [{"slot": 0, "model": 18646, "txd": "matcolours", "texture": "grey-95-percent", "color": 0}]},
+    {"model": 3885, "pos": [0.00037, 0.25244, 0.02832], "rot": [89.99999, 45.00006, -44.99998], "materials": [{"slot": 0, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 1, "model": 18646, "txd": "matcolours", "texture": "grey-10-percent", "color": 0}, {"slot": 2, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 3, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}, {"slot": 4, "model": 19297, "txd": "matlights", "texture": "invisible", "color": 0}]}
+  ]
+}
